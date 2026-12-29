@@ -38,7 +38,18 @@ p{text-wrap:pretty}
 .hd-btn{display:flex;align-items:center;gap:8px;font-size:.875rem;min-height:44px}
 .hd-btn svg{width:22px;fill:none;stroke:currentColor;stroke-width:1.5}
 .hd-menu{display:none}
+/* the two bars meet in the middle, then sweep round like watch hands into an X; closing runs it backwards */
+.hd-menu{width:44px;justify-content:center;margin-right:-11px}
+.hd-menu svg{width:26px;overflow:visible}
+.hd-menu path{transform-origin:12px 8px;transition:rotate .26s cubic-bezier(.6,0,.8,.4),translate .22s cubic-bezier(.2,.8,.2,1) .24s}
+.hd-menu path+path{transform-origin:12px 16px}
+.hd:has(+#menu:popover-open) .hd-menu path{translate:0 4px;rotate:45deg;transition:translate .16s cubic-bezier(.6,0,.8,.4),rotate .55s cubic-bezier(.3,1.5,.5,1) .14s}
+.hd:has(+#menu:popover-open) .hd-menu path+path{translate:0 -4px;rotate:135deg}
+.hd:has(+#menu:popover-open){background:#000}
 #menu{position:fixed;inset:var(--hd) 0 auto;width:100%;border:0;background:#000;color:#fff;padding:8px var(--gut) 28px}
+#menu{clip-path:inset(0 0 100%);transition:clip-path .4s cubic-bezier(.2,.8,.2,1),display .4s allow-discrete,overlay .4s allow-discrete}
+#menu:popover-open{clip-path:inset(0)}
+@starting-style{#menu:popover-open{clip-path:inset(0 0 100%)}}
 #menu a{display:block;padding:14px 0;font-size:1.125rem;text-decoration:none;border-bottom:1px solid #333}
 @media(max-width:1040px){.hd-nav{display:none}.hd-menu{display:flex}.hd [data-search]{margin-left:auto}.hd{gap:16px}}
 @media(max-width:560px){.hd-ind,.hd-btn span{display:none}.hd-logo{width:190px}}
@@ -285,3 +296,6 @@ dialog{border:0;color:var(--ink);margin:auto}dialog::backdrop{background:#000a}
 @keyframes drift{to{transform:translateY(14%)}}
 @keyframes lift{to{transform:translateY(-8%)}}
 @media print{.hd,.scrub,.tray{display:none}}
+@media(prefers-reduced-motion:reduce){.hd .hd-menu path,.hd .hd-menu path+path,#menu{transition:none!important}}
+/* narrow screens: the photo credit wraps to three or four lines, so lift the name clear of it */
+@media(max-width:700px){.wh.cut .wh-t{bottom:108px}}

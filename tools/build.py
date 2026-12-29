@@ -90,7 +90,7 @@ def header(base='', here='', clear=False):
 <header class="hd{' clear' if clear else ''}"><a class="hd-logo" href="{base}index.html" aria-label="Alpinist, home">{ALP}</a><span class="hd-ind">Independent archive</span>
 <nav class="hd-nav" aria-label="Main"><ul>{lk}</ul></nav>
 <button class="hd-btn" type="button" data-search>{SEARCH_I}<span>Search</span></button>
-<button class="hd-btn hd-menu" type="button" popovertarget="menu" aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h18M3 16h18"/></svg></button></header>
+<button class="hd-btn hd-menu" type="button" popovertarget="menu" aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h18"/><path d="M3 16h18"/></svg></button></header>
 <nav id="menu" popover aria-label="Menu"><ul>{lk}</ul></nav>'''
 def footer(base=''):
     return f'''<footer class="ft"><div class="w">
