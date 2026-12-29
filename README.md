@@ -1,28 +1,27 @@
 # Seiko Alpinist Archive
 
-An independent, non-commercial interactive museum and field guide to the Seiko Alpinist, 1959 to today. Not affiliated with Seiko.
+Every Seiko Alpinist since 1959: 58 references, their history, movements and mountains. An independent fan archive, not affiliated with Seiko.
 
-## Run locally
+Live at https://retrocherry.github.io/seiko-alpinist-archive/
 
-```bash
-python3 -m http.server 8791
-```
-
-Then open http://localhost:8791.
-
-## Rebuild after editing data
+## Work on it
 
 ```bash
 python3 tools/build.py
 ```
 
-The build reads the research and curation files and regenerates `index.html`, `watches/*.html` (one page per reference), `assets/js/data.js` and `data/models.json`.
+```bash
+python3 -m http.server 8791
+```
 
-| File | Contents |
+| File | What it holds |
 |---|---|
-| `research/vintage.json`, `sarb.json`, `prospex.json` | Model specs with sources, uncertain fields and disputes |
-| `research/context.json` | Japanese mountains and context facts, fact-checked |
-| `research/images.json` | Photo manifest: licence, author, source URL. Commons files are stored locally; official Seiko images are hotlinked with credit |
-| `research/curation.json` | Editorial layer: series groupings, colour themes, landscape picks, family tree, evolution stages, display copy |
+| `research/*.json` | Facts, sources, disputes and photo licences. The record of what is known. |
+| `tools/content.py` | How it reads: dial names, lead lines, landscapes, history panels, open questions. Edit this to change copy. |
+| `tools/build.py` | Turns both into `index.html`, `models.html`, `archive.html` and `watches/`. |
+| `assets/css/site.css`, `assets/js/site.js` | All styling and behaviour. No framework. |
+| `tools/make_images.py` | Makes the AVIF and JPEG sizes in `assets/photo/`. Needs Pillow. |
+| `tools/check_links.py` | Checks that every linked photograph still loads. |
+| `tools/fetch_terrain.py`, `tools/make_contours.py` | Real elevation contours for the maps. |
 
-Unverified values stay `null` and render as *Unknown*. To change which landscape a watch page uses, edit `landscape_by_ref` in `curation.json`.
+Official Seiko, dealer and press photographs are linked from their own sites with credit, not copied. Anything not confirmed is named under "Unconfirmed" on that watch's page.

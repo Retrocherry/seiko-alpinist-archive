@@ -1,0 +1,231 @@
+{
+ "book": {
+  "title_en": "The History of the Seiko Alpinist",
+  "title_jp": null,
+  "title_jp_note": "No separate Japanese title found; Amazon Japan uses the English title.",
+  "author": "Sadao Ryugo",
+  "author_kanji": "流郷貞夫",
+  "author_instagram": "@mrseikosha (per Fratello and Plus9Time)",
+  "publisher": "パブファンセルフ (Pubfun Self, a self-publishing imprint label as listed by Amazon)",
+  "languages": [
+   "English",
+   "Japanese"
+  ],
+  "language_note": "Amazon classifies it as English; the listing says the text is in both languages.",
+  "isbn": null,
+  "isbn_note": "No ISBN on the Amazon listings.",
+  "paperback": {
+   "asin": "B0DNZXXZZ4",
+   "publication_date": "2024-12-02",
+   "pages": 120,
+   "dimensions": "8.27 x 0.29 x 11.69 in (A4)"
+  },
+  "kindle": {
+   "asin": "B0DQ6NXCX8",
+   "publication_date": "2024-12-18",
+   "file_size": "25.9 MB",
+   "pages": null
+  },
+  "earlier_edition": {
+   "title": "The History of the Seiko Alpinist + 5 Sports Speed-Timer",
+   "published": "2022",
+   "pages": 172,
+   "publisher": null,
+   "isbn": null,
+   "size": "21.4 x 30 x 1.0 cm",
+   "languages": [
+    "Japanese",
+    "English"
+   ],
+   "source_url": "https://www.plus9time.com/general-reference-books",
+   "note": "IMPORTANT: all facts below come from coverage or page images of this 2022 book (Fratello review dated 2022-12-24, Plus9Time listing July 2022, DC Vintage cites 2022). Whether the 2024 book repeats, revises or repaginates them was not verified. Cite the 2022 edition for facts and page numbers."
+  },
+  "urls": [
+   "https://www.amazon.com/History-Seiko-Alpinist-SADAO-RYUGO/dp/B0DNZXXZZ4",
+   "https://www.amazon.com/History-Seiko-Alpinist-sadao-ryugo-ebook/dp/B0DQ6NXCX8",
+   "https://www.amazon.co.jp/dp/B0DNZXXZZ4",
+   "https://www.amazon.co.jp/dp/B0DQ6NXCX8",
+   "https://www.plus9time.com/general-reference-books",
+   "https://www.plus9time.com/blog/2022/7/23/books-three-new-titles-added-to-the-japanese-watch-reference-listing",
+   "https://www.fratellowatches.com/book-review-the-history-of-the-seiko-alpinist-5-sports-speed-timer/"
+  ]
+ },
+ "facts": [
+  {
+   "text": "The introduction dates the launch of the first Alpinist to December 1959 and calls the Laurel Alpinist Seiko's first luminescent waterproof sports watch, with a screw-on back (quoted by Fratello). Supports 1959 over the 1961 claim in our disputes.",
+   "relates_to": "14041; dispute: Year of the first Alpinist",
+   "source_url": "https://www.fratellowatches.com/book-review-the-history-of-the-seiko-alpinist-5-sports-speed-timer/",
+   "attribution": "review of book",
+   "status": "confirms"
+  },
+  {
+   "text": "Page 10 (2022 edition) pictures an original Laurel Alpinist price tag reading 4,500 yen, and a second tag promoting the watch for mountaineering and skiing. Independent support for the SEIKO NEWS price we cite through Hodinkee Japan.",
+   "relates_to": "14041 msrp and purpose",
+   "source_url": "https://www.plus9time.com/general-reference-books",
+   "attribution": "book sample",
+   "status": "confirms"
+  },
+  {
+   "text": "Page 10 shows the 14041 caseback engraved SEIKO LAUREL ALPINIST 14041 STAINLESS STEEL, matching our caseback entry.",
+   "relates_to": "14041 case.caseback",
+   "source_url": "https://www.plus9time.com/general-reference-books",
+   "attribution": "book sample",
+   "status": "confirms"
+  },
+  {
+   "text": "Page 60 labels the Laurel Alpinist 'Dust Proof', matching Hodinkee Japan's point that the original was called dust-proof rather than water-resistant. The book's introduction also uses the word waterproof, so the site should not present a water rating.",
+   "relates_to": "14041 case.water_resistance",
+   "source_url": "https://www.plus9time.com/general-reference-books",
+   "attribution": "book sample",
+   "status": "confirms"
+  },
+  {
+   "text": "Both reference styles have support: page 60 writes J14041, while the caseback shown on page 10 is engraved 14041 without the J.",
+   "relates_to": "14041 uncertain field: ref format",
+   "source_url": "https://www.plus9time.com/general-reference-books",
+   "attribution": "book sample",
+   "status": "confirms"
+  },
+  {
+   "text": "J13033 Champion Alpinist Type 1 dates from 1961 and was planned and designed by Daini Seikosha (Fratello, citing page 20). Supports 1961 over The Spring Bar's 1963.",
+   "relates_to": "J13033; dispute: Champion Alpinist introduction",
+   "source_url": "https://www.fratellowatches.com/book-review-the-history-of-the-seiko-alpinist-5-sports-speed-timer/",
+   "attribution": "review of book",
+   "status": "confirms"
+  },
+  {
+   "text": "The J13033 caseback pictured on page 29 is engraved SEIKO CHAMPION RAIN PROOF STAINLESS STEEL J13033 around an Alpinist script. No mountain logo is visible on it.",
+   "relates_to": "J13033 case.caseback, case.material",
+   "source_url": "https://www.plus9time.com/general-reference-books",
+   "attribution": "book sample",
+   "status": "confirms"
+  },
+  {
+   "text": "J13079 debuted in May 1963 (Fratello says it learned this from the book).",
+   "relates_to": "J13079 year_intro",
+   "source_url": "https://www.fratellowatches.com/book-review-the-history-of-the-seiko-alpinist-5-sports-speed-timer/",
+   "attribution": "review of book",
+   "status": "confirms"
+  },
+  {
+   "text": "A J13079 drawing preserved on Daini Seikosha microfilm was used as a reference for the revived Alpinist (legible on the book page photographed by Fratello, and stated in the review).",
+   "relates_to": "J13079; SCVF005/007/009",
+   "source_url": "https://www.fratellowatches.com/book-review-the-history-of-the-seiko-alpinist-5-sports-speed-timer/",
+   "attribution": "book sample",
+   "status": "confirms"
+  },
+  {
+   "text": "Ryugo says old and new dials and cases are sometimes mixed at a changeover. Fratello applies this to a J13079 dial in an 85899 case; the J13079/85899 example is the reviewer's reading, not a quoted statement by Ryugo.",
+   "relates_to": "J13079; 85899",
+   "source_url": "https://www.fratellowatches.com/book-review-the-history-of-the-seiko-alpinist-5-sports-speed-timer/",
+   "attribution": "review of book",
+   "status": "confirms"
+  },
+  {
+   "text": "Jun Tanaka joined Seiko as a designer in 1980, pushed about ten years later for mechanical watches, and this led to the revived Alpinist in 1995. The book contains an interview with him.",
+   "relates_to": "SCVF005/007/009; dispute: Revival year",
+   "source_url": "https://www.fratellowatches.com/book-review-the-history-of-the-seiko-alpinist-5-sports-speed-timer/",
+   "attribution": "review of book",
+   "status": "confirms"
+  },
+  {
+   "text": "The book counts the Champion Alpinist J13033 as the second Alpinist model, after the Laurel. This conflicts with The Spring Bar's numbering in our 'Generation numbering' dispute, which makes the Champion 850 number 2. It does not conflict with our J13033 record, already labelled 2nd.",
+   "relates_to": "dispute: Generation numbering; J13033",
+   "source_url": "https://www.fratellowatches.com/book-review-the-history-of-the-seiko-alpinist-5-sports-speed-timer/",
+   "attribution": "review of book",
+   "status": "contradicts"
+  },
+  {
+   "text": "J13033 has at least three dial types. Page 29 is headed J13033 Type 3 and calls it the last J13033 model; Type 1 is shown on page 20. Our data only describes Type 1 and an unnamed variant.",
+   "relates_to": "J13033 variants",
+   "source_url": "https://www.plus9time.com/general-reference-books",
+   "attribution": "book sample",
+   "status": "new"
+  },
+  {
+   "text": "J13033 Type 3 has a silver dial with radial lines, a black ring and a north-pointing symbol shaped like a figure 4 at 12 o'clock. The book thinks this symbol is the origin of the idea behind the later direction-finding dials. This is a printed mark and the author's interpretation, not a working compass, so our statement that no 1959-1960s Alpinist had a compass still stands.",
+   "relates_to": "J13033 Type 3; compass_bezel_introduction",
+   "source_url": "https://www.plus9time.com/general-reference-books",
+   "attribution": "book sample",
+   "status": "new"
+  },
+  {
+   "text": "The J13033 Type 3 dial is described as a modified design based on Taro Tanaka's work. Our data names no designer for any 1960s Alpinist.",
+   "relates_to": "J13033 Type 3 designer",
+   "source_url": "https://www.plus9time.com/general-reference-books",
+   "attribution": "book sample",
+   "status": "new"
+  },
+  {
+   "text": "J13033 Type 3 exists with two dials: the earlier prints DIASHOCK 17J under Alpinist, the later prints WATER PROOF there. Both show dial code CHJ13N302E. Page 60 labels the J13033 'Rain Proof', and the pictured caseback says RAIN PROOF even with the WATER PROOF dial.",
+   "relates_to": "J13033 Type 3 dial; case.water_resistance (null in our data)",
+   "source_url": "https://www.plus9time.com/general-reference-books",
+   "attribution": "book sample",
+   "status": "new"
+  },
+  {
+   "text": "The dial-to-type match we list as uncertain is partly resolved: the photographed Type 1 page shows a plain light dial with trapezoid lumed markers, while Type 3 is the radial dial with the black ring (page 29, Plus9Time). This fits Hodinkee Japan's first and second models. Type 2 was not visible.",
+   "relates_to": "J13033 dial_colors; uncertain_fields",
+   "source_url": "https://www.fratellowatches.com/book-review-the-history-of-the-seiko-alpinist-5-sports-speed-timer/",
+   "attribution": "book sample",
+   "status": "new"
+  },
+  {
+   "text": "The Type 1 is photographed on a black leather strap with a red-lined cuff whose flaps close with a snap stud. This is an observation from the photo; no strap text was legible.",
+   "relates_to": "J13033 strap_bracelet",
+   "source_url": "https://www.fratellowatches.com/book-review-the-history-of-the-seiko-alpinist-5-sports-speed-timer/",
+   "attribution": "book sample",
+   "status": "new"
+  },
+  {
+   "text": "The original Laurel Alpinist bund straps varied in colour and stitching by production period. They were not waterproofed, so surviving examples are extremely rare.",
+   "relates_to": "14041 strap_bracelet",
+   "source_url": "https://www.plus9time.com/general-reference-books",
+   "attribution": "book sample",
+   "status": "new"
+  },
+  {
+   "text": "The leather strap was gold-stamped with SEIKO Alpinist (page 10 text and photo).",
+   "relates_to": "14041 strap_bracelet",
+   "source_url": "https://www.plus9time.com/general-reference-books",
+   "attribution": "book sample",
+   "status": "new"
+  },
+  {
+   "text": "The white-dial Laurel Alpinist was made and sold only for a short time and is much rarer than the black, according to a dealer citing Ryugo's 2022 book. Second-hand; the book page was not seen.",
+   "relates_to": "14041 dial_colors",
+   "source_url": "https://www.dcvintagewatches.com/product-page/1959-seiko-laurel-alpinist-ref-j14041-mechanical",
+   "attribution": "article citing Ryugo",
+   "status": "new"
+  },
+  {
+   "text": "The book states whether the black or white Laurel dial came first, but Fratello's review does not reveal the answer.",
+   "relates_to": "14041 dial_colors",
+   "source_url": "https://www.fratellowatches.com/book-review-the-history-of-the-seiko-alpinist-5-sports-speed-timer/",
+   "attribution": "review of book",
+   "status": "new"
+  },
+  {
+   "text": "The book links design features of the 1995 revival to the 1960s watches, including triangular markers combined with numerals and the mountains on the caseback.",
+   "relates_to": "SCVF005/007/009 design_notes; J13079",
+   "source_url": "https://www.fratellowatches.com/book-review-the-history-of-the-seiko-alpinist-5-sports-speed-timer/",
+   "attribution": "book sample",
+   "status": "new"
+  },
+  {
+   "text": "Page 60 reproduces SEIKO NEWS No. 31 (January 1961): Seiko gave watches and clocks to the wintering party of the fifth Japanese Antarctic expedition. The items named are a Cronos, a stopwatch, a Crown and a railroad pocket watch. No Alpinist is named, so the site should not claim that the Alpinist went to Antarctica on this evidence.",
+   "relates_to": "14041; J13033; context",
+   "source_url": "https://www.plus9time.com/general-reference-books",
+   "attribution": "book sample",
+   "status": "new"
+  },
+  {
+   "text": "The 2022 edition covers around 10 Alpinist models, with a spec table and technical drawings closing each chapter, about 30 pages on vintage models, then the Tanaka interview and the modern models. We list six vintage references, so the full book probably contains references or variants we lack; none could be identified.",
+   "relates_to": "coverage gap",
+   "source_url": "https://www.fratellowatches.com/book-review-the-history-of-the-seiko-alpinist-5-sports-speed-timer/",
+   "attribution": "review of book",
+   "status": "new"
+  }
+ ],
+ "not_accessible": "Neither edition was read in full. Amazon's Kindle 'Read sample' was not read: the browser tool refused read.amazon.com and no other route was tried. Only four Alpinist-related pages or part-pages of the 2022 book were legible: pages 10, 29 and 60 (Plus9Time images) and one page photographed by Fratello about the revival; the J13033 Type 1 page was only partly legible, including a sentence about versions of that model that could not be read. A Watchuseek thread on the book and a Slashmarket J13033 listing could not be opened (blocked). A search summary of that listing says the book calls the late J13033 the prototype for the 1995 revival; this was NOT verified and sits awkwardly with the J13079 microfilm statement, so do not use it. Nothing attributed to the book was found on J13043, J13049, the 85899 as a model, cal. 850/851 winding type, whether the Laurel and Champion movements match, case dimensions, case makers or production end dates; those disputes stay open. ATTRIBUTION CHECK on our vintage.json: the claim that 24-hour markings are unique to J13079 is credited to Ryugo's book, but in the Fratello review it reads as the reviewer's own remark, so it should be credited to Fratello."
+}

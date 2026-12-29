@@ -2,3 +2,4 @@
 .claude/
 research/ne_admin0.json
 __pycache__/
+*.npz
