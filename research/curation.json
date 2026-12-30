@@ -10,6 +10,16 @@
  },
  "series": [
   {
+   "id": "solar14",
+   "name": "Alpinist Solar",
+   "match": "^SBEB"
+  },
+  {
+   "id": "ble16",
+   "name": "Alpinist Bluetooth",
+   "match": "^SBE[LK]"
+  },
+  {
    "id": "laurel",
    "name": "Laurel Alpinist",
    "order": 0,
@@ -108,7 +118,7 @@
    "order": 9,
    "era": "Landscape dials",
    "kicker": "Europe-only",
-   "match": "^SPB(199|201|355|531)",
+   "match": "^SPB(197|199|201|355|531)",
    "blurb": "Europe-only runs whose dials are described as mountain scenes: an emerald glacier, a grey sunset, a granite rock face, a night sky at altitude. Quantities ran from 2,000 to 3,000 pieces."
   },
   {
@@ -145,7 +155,7 @@
    "order": 12.5,
    "era": "Limited runs",
    "kicker": "Global & Southeast Asia",
-   "match": "^SPB(337|532)",
+   "match": "^SPB(337|339|341|489|491|532)",
    "blurb": "Limited runs outside the main families: the 5,500-piece Black Series ‘Night Vision’, with green Lumibrite Pro on a black dial, and the 800-piece ‘Snowy Mountain’ for Southeast Asian markets."
   },
   {

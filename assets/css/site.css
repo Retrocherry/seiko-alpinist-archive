@@ -191,7 +191,7 @@ dialog{border:0;color:var(--ink);margin:auto}dialog::backdrop{background:#000a}
 .cx details{margin-top:26px;font-size:.9375rem}summary{cursor:pointer;text-decoration:underline;text-underline-offset:.22em}.cx details p{margin-top:12px}
 .cx-d svg{width:100%;max-height:82svh;touch-action:none;user-select:none;-webkit-user-select:none}
 .cx-d [role=slider]{cursor:grab}.cx-d [role=slider]:active{cursor:grabbing}
-.cx-d [role=slider]:focus-visible{outline:0}.cx-d [role=slider]:focus-visible .fo{stroke:var(--red);stroke-width:3}
+.cx-d svg,.cx-d svg *{outline:none!important;-webkit-tap-highlight-color:transparent}.cx-d [role=slider]:focus-visible .fo{stroke:var(--red);stroke-width:3}
 #cx .gd{transition:opacity .5s}
 
 /* mountains */
@@ -299,3 +299,10 @@ dialog{border:0;color:var(--ink);margin:auto}dialog::backdrop{background:#000a}
 @media(prefers-reduced-motion:reduce){.hd .hd-menu path,.hd .hd-menu path+path,#menu{transition:none!important}}
 /* narrow screens: the photo credit wraps to three or four lines, so lift the name clear of it */
 @media(max-width:700px){.wh.cut .wh-t{bottom:108px}}
+/* product photographs on white */
+.tile.wt{background:#fff;border:1px solid var(--ln)}.gr .tile.wt{border-color:#0000}.tile.wt img{padding:6%}
+.wh.split.white .wh-w{background:#fff}.wh.split.white .wh-w img{object-fit:contain;padding:calc(var(--hd) + 16px) 7% 32px}.wh.split.white .wh-w{min-width:0}
+.panel.white .p-w{align-self:center;justify-self:center;width:min(64vh,82%);min-height:0;aspect-ratio:1;border-radius:50%;background:#fff;overflow:clip}.p-wt{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:9%}
+@media(max-width:900px){.panel.white{padding-top:36px}.panel.white .p-w{width:min(76vw,46svh);height:auto;margin:0 auto 8px}}
+.g-n{max-width:44em;margin:0 0 28px;color:var(--sub)}
+.ctx.wide li{grid-template-columns:7.5em 1fr;gap:0 16px}.ctx.wide b{font-size:1rem;line-height:1.75}.ctx.wide{margin-block:24px 20px}
