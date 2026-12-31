@@ -1,0 +1,1519 @@
+{
+ "generated": "2026-12-29",
+ "note": "The digital Prospex Alpinists, Japan, 2014 to 2016. Specifications from Seiko releases where one exists, otherwise from Kakaku.com and dealers. SBEB021 and SBEB031: no record found.",
+ "undocumented": [
+  {
+   "ref": "SBEB027",
+   "note": "Pink-orange, sold to women, per one dealer.",
+   "source": "https://kakaku.com/item/K0001533954/"
+  },
+  {
+   "ref": "SBEB029",
+   "note": "Silicone band, functions as SBEB003, per one dealer.",
+   "source": "https://kakaku.com/item/K0001533955/"
+  },
+  {
+   "ref": "SBEB033",
+   "note": "Reference only.",
+   "source": "https://kakaku.com/item/K0001533956/"
+  }
+ ],
+ "models": [
+  {
+   "id": "sbeb001",
+   "name": "Prospex Alpinist SBEB001",
+   "series": "Prospex Alpinist digital",
+   "year_intro": 2014,
+   "ref_primary": "SBEB001",
+   "ref_jp": "SBEB001",
+   "nickname": null,
+   "movement": {
+    "caliber": "S822",
+    "type": "solar quartz, digital",
+    "accuracy": "±20 seconds per month"
+   },
+   "case": {
+    "diameter_mm": 44.8,
+    "length_mm": 52.0,
+    "thickness_mm": 12.7,
+    "material": "plastic, aluminium bezel",
+    "caseback": "stainless steel",
+    "water_resistance": "10 bar"
+   },
+   "dial_colors": [
+    "black"
+   ],
+   "compass": {
+    "has": true,
+    "type": "electronic sensor"
+   },
+   "gmt": false,
+   "strap_bracelet": "polyurethane",
+   "market": "Japan only",
+   "msrp": {
+    "amount": 26000,
+    "currency": "JPY",
+    "year": 2014,
+    "note": "excl. tax"
+   },
+   "status": "discontinued",
+   "limited": {
+    "is_limited": false,
+    "quantity": null
+   },
+   "dial_story": {
+    "text": "",
+    "source_url": "https://www.seikowatches.com/jp-ja/news/20140219-17777962719"
+   },
+   "sources": [
+    {
+     "title": "Seiko Japan, release of 19 February 2014",
+     "url": "https://www.seikowatches.com/jp-ja/news/20140219-17777962719",
+     "tier": "official-jp"
+    },
+    {
+     "title": "Kakaku.com, SBEB001 specifications",
+     "url": "https://kakaku.com/item/K0000626602/",
+     "tier": "database"
+    }
+   ]
+  },
+  {
+   "id": "sbeb003",
+   "name": "Prospex Alpinist SBEB003",
+   "series": "Prospex Alpinist digital",
+   "year_intro": 2014,
+   "ref_primary": "SBEB003",
+   "ref_jp": "SBEB003",
+   "nickname": null,
+   "movement": {
+    "caliber": "S822",
+    "type": "solar quartz, digital",
+    "accuracy": "±20 seconds per month"
+   },
+   "case": {
+    "diameter_mm": 44.8,
+    "length_mm": 52.0,
+    "thickness_mm": 12.7,
+    "material": "plastic, aluminium bezel",
+    "caseback": "stainless steel",
+    "water_resistance": "10 bar"
+   },
+   "dial_colors": [
+    "red"
+   ],
+   "compass": {
+    "has": true,
+    "type": "electronic sensor"
+   },
+   "gmt": false,
+   "strap_bracelet": "polyurethane",
+   "market": "Japan only",
+   "msrp": {
+    "amount": 26000,
+    "currency": "JPY",
+    "year": 2014,
+    "note": "excl. tax"
+   },
+   "status": "discontinued",
+   "limited": {
+    "is_limited": false,
+    "quantity": null
+   },
+   "dial_story": {
+    "text": "",
+    "source_url": "https://www.seikowatches.com/jp-ja/news/20140219-17777962719"
+   },
+   "sources": [
+    {
+     "title": "Seiko Japan, release of 19 February 2014",
+     "url": "https://www.seikowatches.com/jp-ja/news/20140219-17777962719",
+     "tier": "official-jp"
+    },
+    {
+     "title": "Kakaku.com, SBEB003 specifications",
+     "url": "https://kakaku.com/item/K0000626603/",
+     "tier": "database"
+    }
+   ]
+  },
+  {
+   "id": "sbeb005",
+   "name": "Prospex Alpinist SBEB005",
+   "series": "Prospex Alpinist digital",
+   "year_intro": 2014,
+   "ref_primary": "SBEB005",
+   "ref_jp": "SBEB005",
+   "nickname": null,
+   "movement": {
+    "caliber": "S822",
+    "type": "solar quartz, digital",
+    "accuracy": "±20 seconds per month"
+   },
+   "case": {
+    "diameter_mm": 44.8,
+    "length_mm": 52.0,
+    "thickness_mm": 12.7,
+    "material": "plastic, aluminium bezel",
+    "caseback": "stainless steel",
+    "water_resistance": "10 bar"
+   },
+   "dial_colors": [
+    "green"
+   ],
+   "compass": {
+    "has": true,
+    "type": "electronic sensor"
+   },
+   "gmt": false,
+   "strap_bracelet": "polyurethane",
+   "market": "Japan only",
+   "msrp": {
+    "amount": 26000,
+    "currency": "JPY",
+    "year": 2014,
+    "note": "excl. tax"
+   },
+   "status": "discontinued",
+   "limited": {
+    "is_limited": false,
+    "quantity": null
+   },
+   "dial_story": {
+    "text": "",
+    "source_url": "https://www.seikowatches.com/jp-ja/news/20140219-17777962719"
+   },
+   "sources": [
+    {
+     "title": "Seiko Japan, release of 19 February 2014",
+     "url": "https://www.seikowatches.com/jp-ja/news/20140219-17777962719",
+     "tier": "official-jp"
+    },
+    {
+     "title": "Kakaku.com, SBEB005 specifications",
+     "url": "https://kakaku.com/item/K0000626604/",
+     "tier": "database"
+    }
+   ]
+  },
+  {
+   "id": "sbeb007",
+   "name": "Prospex Alpinist SBEB007",
+   "series": "Prospex Alpinist digital",
+   "year_intro": 2014,
+   "ref_primary": "SBEB007",
+   "ref_jp": "SBEB007",
+   "nickname": null,
+   "movement": {
+    "caliber": "S822",
+    "type": "solar quartz, digital",
+    "accuracy": "±20 seconds per month"
+   },
+   "case": {
+    "diameter_mm": 44.8,
+    "length_mm": 52.0,
+    "thickness_mm": 12.7,
+    "material": "plastic, aluminium bezel",
+    "caseback": "stainless steel",
+    "water_resistance": "10 bar"
+   },
+   "dial_colors": [
+    "purple"
+   ],
+   "compass": {
+    "has": true,
+    "type": "electronic sensor"
+   },
+   "gmt": false,
+   "strap_bracelet": "polyurethane, camouflage",
+   "market": "Japan only",
+   "msrp": {
+    "amount": 27000,
+    "currency": "JPY",
+    "year": 2014,
+    "note": "excl. tax"
+   },
+   "status": "limited",
+   "limited": {
+    "is_limited": true,
+    "quantity": 700
+   },
+   "dial_story": {
+    "text": "",
+    "source_url": "https://www.seikowatches.com/jp-ja/news/20140219-17777962719"
+   },
+   "sources": [
+    {
+     "title": "Seiko Japan, release of 19 February 2014",
+     "url": "https://www.seikowatches.com/jp-ja/news/20140219-17777962719",
+     "tier": "official-jp"
+    },
+    {
+     "title": "Kakaku.com, SBEB007 specifications",
+     "url": "https://kakaku.com/item/K0000626601/",
+     "tier": "database"
+    }
+   ]
+  },
+  {
+   "id": "sbeb009",
+   "name": "Prospex Alpinist SBEB009",
+   "series": "Prospex Alpinist digital",
+   "year_intro": 2014,
+   "ref_primary": "SBEB009",
+   "ref_jp": "SBEB009",
+   "nickname": "Goraiko",
+   "movement": {
+    "caliber": "S822",
+    "type": "solar quartz, digital",
+    "accuracy": "±20 seconds per month"
+   },
+   "case": {
+    "diameter_mm": 44.8,
+    "length_mm": 52.0,
+    "thickness_mm": 12.7,
+    "material": "plastic, aluminium bezel",
+    "caseback": "stainless steel",
+    "water_resistance": "10 bar"
+   },
+   "dial_colors": [
+    "gold and black"
+   ],
+   "compass": {
+    "has": true,
+    "type": "electronic sensor"
+   },
+   "gmt": false,
+   "strap_bracelet": "polyurethane",
+   "market": "Japan only",
+   "msrp": {
+    "amount": 27000,
+    "currency": "JPY",
+    "year": 2014,
+    "note": "excl. tax"
+   },
+   "status": "limited",
+   "limited": {
+    "is_limited": true,
+    "quantity": 1500
+   },
+   "dial_story": {
+    "text": "",
+    "source_url": "https://www.seikowatches.com/jp-ja/news/20140423-17782496425"
+   },
+   "sources": [
+    {
+     "title": "Seiko Japan, release of 23 April 2014 (Mount Fuji editions)",
+     "url": "https://www.seikowatches.com/jp-ja/news/20140423-17782496425",
+     "tier": "official-jp"
+    },
+    {
+     "title": "Kakaku.com, SBEB009 specifications",
+     "url": "https://kakaku.com/item/K0000650716/",
+     "tier": "database"
+    }
+   ]
+  },
+  {
+   "id": "sbeb011",
+   "name": "Prospex Alpinist SBEB011",
+   "series": "Prospex Alpinist digital",
+   "year_intro": 2014,
+   "ref_primary": "SBEB011",
+   "ref_jp": "SBEB011",
+   "nickname": "Kansetsu",
+   "movement": {
+    "caliber": "S822",
+    "type": "solar quartz, digital",
+    "accuracy": "±20 seconds per month"
+   },
+   "case": {
+    "diameter_mm": 44.8,
+    "length_mm": 52.0,
+    "thickness_mm": 12.7,
+    "material": "plastic, aluminium bezel",
+    "caseback": "stainless steel",
+    "water_resistance": "10 bar"
+   },
+   "dial_colors": [
+    "silver and blue"
+   ],
+   "compass": {
+    "has": true,
+    "type": "electronic sensor"
+   },
+   "gmt": false,
+   "strap_bracelet": "polyurethane",
+   "market": "Japan only",
+   "msrp": {
+    "amount": 27000,
+    "currency": "JPY",
+    "year": 2014,
+    "note": "excl. tax"
+   },
+   "status": "limited",
+   "limited": {
+    "is_limited": true,
+    "quantity": 1000
+   },
+   "dial_story": {
+    "text": "",
+    "source_url": "https://www.seikowatches.com/jp-ja/news/20140423-17782496425"
+   },
+   "sources": [
+    {
+     "title": "Seiko Japan, release of 23 April 2014 (Mount Fuji editions)",
+     "url": "https://www.seikowatches.com/jp-ja/news/20140423-17782496425",
+     "tier": "official-jp"
+    },
+    {
+     "title": "Kakaku.com, SBEB011 specifications",
+     "url": "https://kakaku.com/item/K0000650717/",
+     "tier": "database"
+    }
+   ]
+  },
+  {
+   "id": "sbeb013",
+   "name": "Prospex Alpinist SBEB013",
+   "series": "Prospex Alpinist digital",
+   "year_intro": 2014,
+   "ref_primary": "SBEB013",
+   "ref_jp": "SBEB013",
+   "nickname": null,
+   "movement": {
+    "caliber": "S822",
+    "type": "solar quartz, digital",
+    "accuracy": "±20 seconds per month"
+   },
+   "case": {
+    "diameter_mm": 44.9,
+    "length_mm": 56.5,
+    "thickness_mm": 14.5,
+    "material": "plastic, stainless steel bezel",
+    "caseback": "stainless steel",
+    "water_resistance": "10 bar"
+   },
+   "dial_colors": [
+    "silver"
+   ],
+   "compass": {
+    "has": true,
+    "type": "electronic sensor"
+   },
+   "gmt": false,
+   "strap_bracelet": "titanium",
+   "market": "Japan only",
+   "msrp": {
+    "amount": 48000,
+    "currency": "JPY",
+    "year": 2014,
+    "note": "excl. tax"
+   },
+   "status": "discontinued",
+   "limited": {
+    "is_limited": false,
+    "quantity": null
+   },
+   "dial_story": {
+    "text": "",
+    "source_url": "https://www.seikowatches.com/jp-ja/news/20141119-17425702289"
+   },
+   "sources": [
+    {
+     "title": "Seiko Japan, release of 19 November 2014",
+     "url": "https://www.seikowatches.com/jp-ja/news/20141119-17425702289",
+     "tier": "official-jp"
+    },
+    {
+     "title": "Kakaku.com, SBEB013 specifications",
+     "url": "https://kakaku.com/item/K0000721121/",
+     "tier": "database"
+    }
+   ]
+  },
+  {
+   "id": "sbeb015",
+   "name": "Prospex Alpinist SBEB015",
+   "series": "Prospex Alpinist digital",
+   "year_intro": 2014,
+   "ref_primary": "SBEB015",
+   "ref_jp": "SBEB015",
+   "nickname": null,
+   "movement": {
+    "caliber": "S822",
+    "type": "solar quartz, digital",
+    "accuracy": "±20 seconds per month"
+   },
+   "case": {
+    "diameter_mm": 44.9,
+    "length_mm": 56.5,
+    "thickness_mm": 14.5,
+    "material": "plastic, hard-coated stainless steel bezel",
+    "caseback": "stainless steel",
+    "water_resistance": "10 bar"
+   },
+   "dial_colors": [
+    "black"
+   ],
+   "compass": {
+    "has": true,
+    "type": "electronic sensor"
+   },
+   "gmt": false,
+   "strap_bracelet": "titanium",
+   "market": "Japan only",
+   "msrp": {
+    "amount": 53000,
+    "currency": "JPY",
+    "year": 2014,
+    "note": "excl. tax"
+   },
+   "status": "discontinued",
+   "limited": {
+    "is_limited": false,
+    "quantity": null
+   },
+   "dial_story": {
+    "text": "",
+    "source_url": "https://www.seikowatches.com/jp-ja/news/20141119-17425702289"
+   },
+   "sources": [
+    {
+     "title": "Seiko Japan, release of 19 November 2014",
+     "url": "https://www.seikowatches.com/jp-ja/news/20141119-17425702289",
+     "tier": "official-jp"
+    },
+    {
+     "title": "Kakaku.com, SBEB015 specifications",
+     "url": "https://kakaku.com/item/K0000721122/",
+     "tier": "database"
+    }
+   ]
+  },
+  {
+   "id": "sbeb017",
+   "name": "Prospex Alpinist SBEB017",
+   "series": "Prospex Alpinist digital",
+   "year_intro": 2014,
+   "ref_primary": "SBEB017",
+   "ref_jp": "SBEB017",
+   "nickname": null,
+   "movement": {
+    "caliber": "S822",
+    "type": "solar quartz, digital",
+    "accuracy": "±20 seconds per month"
+   },
+   "case": {
+    "diameter_mm": 44.9,
+    "length_mm": 56.5,
+    "thickness_mm": 14.5,
+    "material": "plastic, stainless steel bezel",
+    "caseback": "stainless steel",
+    "water_resistance": "10 bar"
+   },
+   "dial_colors": [
+    "silver and green"
+   ],
+   "compass": {
+    "has": true,
+    "type": "electronic sensor"
+   },
+   "gmt": false,
+   "strap_bracelet": "nylon",
+   "market": "Japan only",
+   "msrp": {
+    "amount": 38000,
+    "currency": "JPY",
+    "year": 2014,
+    "note": "excl. tax"
+   },
+   "status": "discontinued",
+   "limited": {
+    "is_limited": false,
+    "quantity": null
+   },
+   "dial_story": {
+    "text": "",
+    "source_url": "https://www.seikowatches.com/jp-ja/news/20141119-17425702289"
+   },
+   "sources": [
+    {
+     "title": "Seiko Japan, release of 19 November 2014",
+     "url": "https://www.seikowatches.com/jp-ja/news/20141119-17425702289",
+     "tier": "official-jp"
+    },
+    {
+     "title": "Kakaku.com, SBEB017 specifications",
+     "url": "https://kakaku.com/item/K0000721123/",
+     "tier": "database"
+    }
+   ]
+  },
+  {
+   "id": "sbeb019",
+   "name": "Prospex Alpinist SBEB019",
+   "series": "Prospex Alpinist digital",
+   "year_intro": 2014,
+   "ref_primary": "SBEB019",
+   "ref_jp": "SBEB019",
+   "nickname": null,
+   "movement": {
+    "caliber": "S822",
+    "type": "solar quartz, digital",
+    "accuracy": "±20 seconds per month"
+   },
+   "case": {
+    "diameter_mm": 44.9,
+    "length_mm": 56.5,
+    "thickness_mm": 14.5,
+    "material": "plastic, hard-coated stainless steel bezel",
+    "caseback": "stainless steel",
+    "water_resistance": "10 bar"
+   },
+   "dial_colors": [
+    "black and red"
+   ],
+   "compass": {
+    "has": true,
+    "type": "electronic sensor"
+   },
+   "gmt": false,
+   "strap_bracelet": "titanium and nylon",
+   "market": "Japan only",
+   "msrp": {
+    "amount": 58000,
+    "currency": "JPY",
+    "year": 2014,
+    "note": "excl. tax"
+   },
+   "status": "limited",
+   "limited": {
+    "is_limited": true,
+    "quantity": 500
+   },
+   "dial_story": {
+    "text": "",
+    "source_url": "https://www.seikowatches.com/jp-ja/news/20141119-17425702289"
+   },
+   "sources": [
+    {
+     "title": "Seiko Japan, release of 19 November 2014",
+     "url": "https://www.seikowatches.com/jp-ja/news/20141119-17425702289",
+     "tier": "official-jp"
+    },
+    {
+     "title": "Kakaku.com, SBEB019 specifications",
+     "url": "https://kakaku.com/item/K0000721120/",
+     "tier": "database"
+    }
+   ]
+  },
+  {
+   "id": "sbeb023",
+   "name": "Prospex Alpinist SBEB023",
+   "series": "Prospex Alpinist digital",
+   "year_intro": 2015,
+   "ref_primary": "SBEB023",
+   "ref_jp": "SBEB023",
+   "nickname": null,
+   "movement": {
+    "caliber": "S822",
+    "type": "solar quartz, digital",
+    "accuracy": "±20 seconds per month"
+   },
+   "case": {
+    "diameter_mm": 44.8,
+    "length_mm": 52.0,
+    "thickness_mm": 12.7,
+    "material": "plastic",
+    "caseback": "stainless steel",
+    "water_resistance": "10 bar"
+   },
+   "dial_colors": [
+    "pink"
+   ],
+   "compass": {
+    "has": true,
+    "type": "electronic sensor"
+   },
+   "gmt": false,
+   "strap_bracelet": "polyurethane",
+   "market": "Japan only",
+   "msrp": {
+    "amount": 29000,
+    "currency": "JPY",
+    "year": 2015,
+    "note": "excl. tax"
+   },
+   "status": "discontinued",
+   "limited": {
+    "is_limited": false,
+    "quantity": null
+   },
+   "dial_story": null,
+   "sources": [
+    {
+     "title": "Kakaku.com, SBEB023 specifications",
+     "url": "https://kakaku.com/item/K0000773737/",
+     "tier": "database"
+    }
+   ]
+  },
+  {
+   "id": "sbeb025",
+   "name": "Prospex Alpinist SBEB025",
+   "series": "Prospex Alpinist digital",
+   "year_intro": 2015,
+   "ref_primary": "SBEB025",
+   "ref_jp": "SBEB025",
+   "nickname": null,
+   "movement": {
+    "caliber": "S822",
+    "type": "solar quartz, digital",
+    "accuracy": "±20 seconds per month"
+   },
+   "case": {
+    "diameter_mm": 44.8,
+    "length_mm": 52.0,
+    "thickness_mm": 12.7,
+    "material": "plastic",
+    "caseback": "stainless steel",
+    "water_resistance": "10 bar"
+   },
+   "dial_colors": [
+    "white and silver"
+   ],
+   "compass": {
+    "has": true,
+    "type": "electronic sensor"
+   },
+   "gmt": false,
+   "strap_bracelet": "camouflage",
+   "market": "Japan only",
+   "msrp": {
+    "amount": 29000,
+    "currency": "JPY",
+    "year": 2015,
+    "note": "excl. tax"
+   },
+   "status": "discontinued",
+   "limited": {
+    "is_limited": false,
+    "quantity": null
+   },
+   "dial_story": null,
+   "sources": [
+    {
+     "title": "Kakaku.com, SBEB025 specifications",
+     "url": "https://kakaku.com/item/K0000773738/",
+     "tier": "database"
+    }
+   ]
+  },
+  {
+   "id": "sbeb035",
+   "name": "Prospex Alpinist SBEB035",
+   "series": "Prospex Alpinist digital",
+   "year_intro": 2015,
+   "ref_primary": "SBEB035",
+   "ref_jp": "SBEB035",
+   "nickname": "Summer Fuji",
+   "movement": {
+    "caliber": "S822",
+    "type": "solar quartz, digital",
+    "accuracy": "±20 seconds per month"
+   },
+   "case": {
+    "diameter_mm": 44.9,
+    "length_mm": 56.5,
+    "thickness_mm": 14.5,
+    "material": "plastic, stainless steel bezel",
+    "caseback": "stainless steel",
+    "water_resistance": "10 bar"
+   },
+   "dial_colors": [
+    "silver and yellow-green"
+   ],
+   "compass": {
+    "has": true,
+    "type": "electronic sensor"
+   },
+   "gmt": false,
+   "strap_bracelet": "nylon",
+   "market": "Japan only",
+   "msrp": {
+    "amount": 40000,
+    "currency": "JPY",
+    "year": 2015,
+    "note": "excl. tax"
+   },
+   "status": "limited",
+   "limited": {
+    "is_limited": true,
+    "quantity": 900
+   },
+   "dial_story": {
+    "text": "",
+    "source_url": "https://www.jackroad.co.jp/shop/g/gse1078/"
+   },
+   "sources": [
+    {
+     "title": "Jackroad listing, SBEB035",
+     "url": "https://www.jackroad.co.jp/shop/g/gse1078/",
+     "tier": "retailer"
+    },
+    {
+     "title": "Kakaku.com, SBEB035 specifications",
+     "url": "https://kakaku.com/item/K0000773735/",
+     "tier": "database"
+    }
+   ]
+  },
+  {
+   "id": "sbeb037",
+   "name": "Prospex Alpinist SBEB037",
+   "series": "Prospex Alpinist digital",
+   "year_intro": 2015,
+   "ref_primary": "SBEB037",
+   "ref_jp": "SBEB037",
+   "nickname": "Red Fuji",
+   "movement": {
+    "caliber": "S822",
+    "type": "solar quartz, digital",
+    "accuracy": "±20 seconds per month"
+   },
+   "case": {
+    "diameter_mm": 44.9,
+    "length_mm": 56.5,
+    "thickness_mm": 14.5,
+    "material": "plastic, stainless steel bezel",
+    "caseback": "stainless steel",
+    "water_resistance": "10 bar"
+   },
+   "dial_colors": [
+    "black and red"
+   ],
+   "compass": {
+    "has": true,
+    "type": "electronic sensor"
+   },
+   "gmt": false,
+   "strap_bracelet": "nylon",
+   "market": "Japan only",
+   "msrp": {
+    "amount": 40000,
+    "currency": "JPY",
+    "year": 2015,
+    "note": "excl. tax"
+   },
+   "status": "limited",
+   "limited": {
+    "is_limited": true,
+    "quantity": null
+   },
+   "dial_story": {
+    "text": "",
+    "source_url": "https://www.jackroad.co.jp/shop/g/gse1079/"
+   },
+   "sources": [
+    {
+     "title": "Jackroad listing, SBEB037",
+     "url": "https://www.jackroad.co.jp/shop/g/gse1079/",
+     "tier": "retailer"
+    },
+    {
+     "title": "Kakaku.com, SBEB037 specifications",
+     "url": "https://kakaku.com/item/K0000773736/",
+     "tier": "database"
+    }
+   ]
+  },
+  {
+   "id": "sbeb039",
+   "name": "Prospex Alpinist SBEB039",
+   "series": "Prospex Alpinist digital",
+   "year_intro": 2015,
+   "ref_primary": "SBEB039",
+   "ref_jp": "SBEB039",
+   "nickname": "Snow White",
+   "movement": {
+    "caliber": "S822",
+    "type": "solar quartz, digital",
+    "accuracy": "±20 seconds per month"
+   },
+   "case": {
+    "diameter_mm": 44.8,
+    "length_mm": 52.0,
+    "thickness_mm": 12.7,
+    "material": "plastic",
+    "caseback": "stainless steel",
+    "water_resistance": "10 bar"
+   },
+   "dial_colors": [
+    "white"
+   ],
+   "compass": {
+    "has": true,
+    "type": "electronic sensor"
+   },
+   "gmt": false,
+   "strap_bracelet": "polyurethane",
+   "market": "Japan only",
+   "msrp": {
+    "amount": 30000,
+    "currency": "JPY",
+    "year": 2015,
+    "note": "excl. tax"
+   },
+   "status": "limited",
+   "limited": {
+    "is_limited": true,
+    "quantity": 1000
+   },
+   "dial_story": {
+    "text": "",
+    "source_url": "https://www.koyonet-1962.com/watch/sebe039.html"
+   },
+   "sources": [
+    {
+     "title": "Koyonet listing, SBEB039",
+     "url": "https://www.koyonet-1962.com/watch/sebe039.html",
+     "tier": "retailer"
+    },
+    {
+     "title": "Kakaku.com, SBEB039 specifications",
+     "url": "https://kakaku.com/item/K0000829807/",
+     "tier": "database"
+    }
+   ]
+  },
+  {
+   "id": "sbeb041",
+   "name": "Prospex Alpinist SBEB041",
+   "series": "Prospex Alpinist digital",
+   "year_intro": 2015,
+   "ref_primary": "SBEB041",
+   "ref_jp": "SBEB041",
+   "nickname": null,
+   "movement": {
+    "caliber": "S822",
+    "type": "solar quartz, digital",
+    "accuracy": "±20 seconds per month"
+   },
+   "case": {
+    "diameter_mm": 44.8,
+    "length_mm": 52.0,
+    "thickness_mm": 12.7,
+    "material": "plastic",
+    "caseback": "stainless steel",
+    "water_resistance": "10 bar"
+   },
+   "dial_colors": [
+    "blue"
+   ],
+   "compass": {
+    "has": true,
+    "type": "electronic sensor"
+   },
+   "gmt": false,
+   "strap_bracelet": "polyurethane",
+   "market": "Japan only",
+   "msrp": {
+    "amount": 30000,
+    "currency": "JPY",
+    "year": 2015,
+    "note": "excl. tax"
+   },
+   "status": "limited",
+   "limited": {
+    "is_limited": true,
+    "quantity": null
+   },
+   "dial_story": null,
+   "sources": [
+    {
+     "title": "Kakaku.com, SBEB041 specifications",
+     "url": "https://kakaku.com/item/K0000829808/",
+     "tier": "database"
+    }
+   ]
+  },
+  {
+   "id": "sbel001",
+   "name": "Prospex Alpinist SBEL001",
+   "series": "Prospex Alpinist digital",
+   "year_intro": 2016,
+   "ref_primary": "SBEL001",
+   "ref_jp": "SBEL001",
+   "nickname": null,
+   "movement": {
+    "caliber": "S830",
+    "type": "solar quartz, digital",
+    "accuracy": "±20 seconds per month"
+   },
+   "case": {
+    "diameter_mm": 48.1,
+    "length_mm": 57.9,
+    "thickness_mm": 13.6,
+    "material": "plastic",
+    "caseback": "stainless steel",
+    "water_resistance": "10 bar"
+   },
+   "dial_colors": [
+    "black and silver"
+   ],
+   "compass": {
+    "has": true,
+    "type": "electronic sensor"
+   },
+   "gmt": false,
+   "strap_bracelet": "silicone",
+   "market": "Japan only",
+   "msrp": {
+    "amount": 44000,
+    "currency": "JPY",
+    "year": 2016,
+    "note": "excl. tax"
+   },
+   "status": "discontinued",
+   "limited": {
+    "is_limited": false,
+    "quantity": null
+   },
+   "dial_story": {
+    "text": "",
+    "source_url": "https://news.mynavi.jp/article/20160201-a543/"
+   },
+   "sources": [
+    {
+     "title": "Mynavi News, 1 February 2016",
+     "url": "https://news.mynavi.jp/article/20160201-a543/",
+     "tier": "press"
+    },
+    {
+     "title": "ASCII.jp, February 2016",
+     "url": "https://ascii.jp/elem/000/001/114/1114012/",
+     "tier": "press"
+    },
+    {
+     "title": "Kakaku.com, SBEL001 specifications",
+     "url": "https://kakaku.com/item/K0000854590/",
+     "tier": "database"
+    }
+   ]
+  },
+  {
+   "id": "sbel003",
+   "name": "Prospex Alpinist SBEL003",
+   "series": "Prospex Alpinist digital",
+   "year_intro": 2016,
+   "ref_primary": "SBEL003",
+   "ref_jp": "SBEL003",
+   "nickname": null,
+   "movement": {
+    "caliber": "S830",
+    "type": "solar quartz, digital",
+    "accuracy": "±20 seconds per month"
+   },
+   "case": {
+    "diameter_mm": 48.1,
+    "length_mm": 57.9,
+    "thickness_mm": 13.6,
+    "material": "plastic",
+    "caseback": "stainless steel",
+    "water_resistance": "10 bar"
+   },
+   "dial_colors": [
+    "black and pink"
+   ],
+   "compass": {
+    "has": true,
+    "type": "electronic sensor"
+   },
+   "gmt": false,
+   "strap_bracelet": "silicone",
+   "market": "Japan only",
+   "msrp": {
+    "amount": 44000,
+    "currency": "JPY",
+    "year": 2016,
+    "note": "excl. tax"
+   },
+   "status": "discontinued",
+   "limited": {
+    "is_limited": false,
+    "quantity": null
+   },
+   "dial_story": {
+    "text": "",
+    "source_url": "https://news.mynavi.jp/article/20160201-a543/"
+   },
+   "sources": [
+    {
+     "title": "Mynavi News, 1 February 2016",
+     "url": "https://news.mynavi.jp/article/20160201-a543/",
+     "tier": "press"
+    },
+    {
+     "title": "ASCII.jp, February 2016",
+     "url": "https://ascii.jp/elem/000/001/114/1114012/",
+     "tier": "press"
+    },
+    {
+     "title": "Kakaku.com, SBEL003 specifications",
+     "url": "https://kakaku.com/item/K0000854591/",
+     "tier": "database"
+    }
+   ]
+  },
+  {
+   "id": "sbel005",
+   "name": "Prospex Alpinist SBEL005",
+   "series": "Prospex Alpinist digital",
+   "year_intro": 2016,
+   "ref_primary": "SBEL005",
+   "ref_jp": "SBEL005",
+   "nickname": null,
+   "movement": {
+    "caliber": "S830",
+    "type": "solar quartz, digital",
+    "accuracy": "±20 seconds per month"
+   },
+   "case": {
+    "diameter_mm": 48.1,
+    "length_mm": 57.9,
+    "thickness_mm": 13.6,
+    "material": "plastic",
+    "caseback": "stainless steel",
+    "water_resistance": "10 bar"
+   },
+   "dial_colors": [
+    "black"
+   ],
+   "compass": {
+    "has": true,
+    "type": "electronic sensor"
+   },
+   "gmt": false,
+   "strap_bracelet": "silicone",
+   "market": "Japan only",
+   "msrp": {
+    "amount": 44000,
+    "currency": "JPY",
+    "year": 2016,
+    "note": "excl. tax"
+   },
+   "status": "discontinued",
+   "limited": {
+    "is_limited": false,
+    "quantity": null
+   },
+   "dial_story": {
+    "text": "",
+    "source_url": "https://news.mynavi.jp/article/20160201-a543/"
+   },
+   "sources": [
+    {
+     "title": "Mynavi News, 1 February 2016",
+     "url": "https://news.mynavi.jp/article/20160201-a543/",
+     "tier": "press"
+    },
+    {
+     "title": "ASCII.jp, February 2016",
+     "url": "https://ascii.jp/elem/000/001/114/1114012/",
+     "tier": "press"
+    },
+    {
+     "title": "Kakaku.com, SBEL005 specifications",
+     "url": "https://kakaku.com/item/K0000854592/",
+     "tier": "database"
+    }
+   ]
+  },
+  {
+   "id": "sbel007",
+   "name": "Prospex Alpinist SBEL007",
+   "series": "Prospex Alpinist digital",
+   "year_intro": 2016,
+   "ref_primary": "SBEL007",
+   "ref_jp": "SBEL007",
+   "nickname": null,
+   "movement": {
+    "caliber": "S830",
+    "type": "solar quartz, digital",
+    "accuracy": "±20 seconds per month"
+   },
+   "case": {
+    "diameter_mm": 48.1,
+    "length_mm": 57.9,
+    "thickness_mm": 13.6,
+    "material": "plastic",
+    "caseback": "stainless steel",
+    "water_resistance": "10 bar"
+   },
+   "dial_colors": [
+    "red and black"
+   ],
+   "compass": {
+    "has": true,
+    "type": "electronic sensor"
+   },
+   "gmt": false,
+   "strap_bracelet": "silicone",
+   "market": "Japan only",
+   "msrp": {
+    "amount": 45000,
+    "currency": "JPY",
+    "year": 2016,
+    "note": "excl. tax"
+   },
+   "status": "discontinued",
+   "limited": {
+    "is_limited": false,
+    "quantity": null
+   },
+   "dial_story": {
+    "text": "",
+    "source_url": "https://news.mynavi.jp/article/20160201-a543/"
+   },
+   "sources": [
+    {
+     "title": "Mynavi News, 1 February 2016",
+     "url": "https://news.mynavi.jp/article/20160201-a543/",
+     "tier": "press"
+    },
+    {
+     "title": "ASCII.jp, February 2016",
+     "url": "https://ascii.jp/elem/000/001/114/1114012/",
+     "tier": "press"
+    },
+    {
+     "title": "Kakaku.com, SBEL007 specifications",
+     "url": "https://kakaku.com/item/K0000854593/",
+     "tier": "database"
+    }
+   ]
+  },
+  {
+   "id": "sbel009",
+   "name": "Prospex Alpinist SBEL009",
+   "series": "Prospex Alpinist digital",
+   "year_intro": 2016,
+   "ref_primary": "SBEL009",
+   "ref_jp": "SBEL009",
+   "nickname": "Mountain Day",
+   "movement": {
+    "caliber": "S830",
+    "type": "solar quartz, digital",
+    "accuracy": "±20 seconds per month"
+   },
+   "case": {
+    "diameter_mm": 48.1,
+    "length_mm": 57.9,
+    "thickness_mm": 13.6,
+    "material": "plastic",
+    "caseback": "stainless steel",
+    "water_resistance": "10 bar"
+   },
+   "dial_colors": [
+    "white"
+   ],
+   "compass": {
+    "has": true,
+    "type": "electronic sensor"
+   },
+   "gmt": false,
+   "strap_bracelet": "silicone",
+   "market": "Japan only",
+   "msrp": {
+    "amount": 45000,
+    "currency": "JPY",
+    "year": 2016,
+    "note": "excl. tax"
+   },
+   "status": "limited",
+   "limited": {
+    "is_limited": true,
+    "quantity": 1000
+   },
+   "dial_story": {
+    "text": "",
+    "source_url": "https://news.mynavi.jp/article/20160201-a543/"
+   },
+   "sources": [
+    {
+     "title": "Mynavi News, 1 February 2016",
+     "url": "https://news.mynavi.jp/article/20160201-a543/",
+     "tier": "press"
+    },
+    {
+     "title": "ASCII.jp, February 2016",
+     "url": "https://ascii.jp/elem/000/001/114/1114012/",
+     "tier": "press"
+    },
+    {
+     "title": "Kakaku.com, SBEL009 specifications",
+     "url": "https://kakaku.com/item/K0000854594/",
+     "tier": "database"
+    }
+   ]
+  },
+  {
+   "id": "sbek001",
+   "name": "Prospex Alpinist SBEK001",
+   "series": "Prospex Alpinist digital",
+   "year_intro": 2016,
+   "ref_primary": "SBEK001",
+   "ref_jp": "SBEK001",
+   "nickname": null,
+   "movement": {
+    "caliber": "S810",
+    "type": "solar quartz, digital",
+    "accuracy": "±20 seconds per month"
+   },
+   "case": {
+    "diameter_mm": 44.9,
+    "length_mm": 53.8,
+    "thickness_mm": 12.5,
+    "material": "plastic",
+    "caseback": "stainless steel",
+    "water_resistance": "10 bar"
+   },
+   "dial_colors": [
+    "black"
+   ],
+   "compass": {
+    "has": true,
+    "type": "electronic sensor"
+   },
+   "gmt": false,
+   "strap_bracelet": "silicone",
+   "market": "Japan only",
+   "msrp": {
+    "amount": 37000,
+    "currency": "JPY",
+    "year": 2016,
+    "note": "excl. tax"
+   },
+   "status": "discontinued",
+   "limited": {
+    "is_limited": false,
+    "quantity": null
+   },
+   "dial_story": {
+    "text": "",
+    "source_url": "https://prtimes.jp/main/html/rd/p/000000028.000010826.html"
+   },
+   "sources": [
+    {
+     "title": "PR Times, release on the smaller Bluetooth Alpinist, 2016",
+     "url": "https://prtimes.jp/main/html/rd/p/000000028.000010826.html",
+     "tier": "press"
+    },
+    {
+     "title": "PC Watch, 2016",
+     "url": "https://pc.watch.impress.co.jp/docs/news/1014729.html",
+     "tier": "press"
+    },
+    {
+     "title": "Kakaku.com, SBEK001 specifications",
+     "url": "https://kakaku.com/item/K0000901089/",
+     "tier": "database"
+    }
+   ]
+  },
+  {
+   "id": "sbek003",
+   "name": "Prospex Alpinist SBEK003",
+   "series": "Prospex Alpinist digital",
+   "year_intro": 2016,
+   "ref_primary": "SBEK003",
+   "ref_jp": "SBEK003",
+   "nickname": null,
+   "movement": {
+    "caliber": "S810",
+    "type": "solar quartz, digital",
+    "accuracy": "±20 seconds per month"
+   },
+   "case": {
+    "diameter_mm": 44.9,
+    "length_mm": 53.8,
+    "thickness_mm": 12.5,
+    "material": "plastic",
+    "caseback": "stainless steel",
+    "water_resistance": "10 bar"
+   },
+   "dial_colors": [
+    "black and red"
+   ],
+   "compass": {
+    "has": true,
+    "type": "electronic sensor"
+   },
+   "gmt": false,
+   "strap_bracelet": "silicone",
+   "market": "Japan only",
+   "msrp": {
+    "amount": 37000,
+    "currency": "JPY",
+    "year": 2016,
+    "note": "excl. tax"
+   },
+   "status": "discontinued",
+   "limited": {
+    "is_limited": false,
+    "quantity": null
+   },
+   "dial_story": {
+    "text": "",
+    "source_url": "https://prtimes.jp/main/html/rd/p/000000028.000010826.html"
+   },
+   "sources": [
+    {
+     "title": "PR Times, release on the smaller Bluetooth Alpinist, 2016",
+     "url": "https://prtimes.jp/main/html/rd/p/000000028.000010826.html",
+     "tier": "press"
+    },
+    {
+     "title": "PC Watch, 2016",
+     "url": "https://pc.watch.impress.co.jp/docs/news/1014729.html",
+     "tier": "press"
+    },
+    {
+     "title": "Kakaku.com, SBEK003 specifications",
+     "url": "https://kakaku.com/item/K0000901088/",
+     "tier": "database"
+    }
+   ]
+  },
+  {
+   "id": "sbek005",
+   "name": "Prospex Alpinist SBEK005",
+   "series": "Prospex Alpinist digital",
+   "year_intro": 2016,
+   "ref_primary": "SBEK005",
+   "ref_jp": "SBEK005",
+   "nickname": "Heidi",
+   "movement": {
+    "caliber": "S811",
+    "type": "solar quartz, digital",
+    "accuracy": "±20 seconds per month"
+   },
+   "case": {
+    "diameter_mm": 44.9,
+    "length_mm": 53.8,
+    "thickness_mm": 12.5,
+    "material": "plastic",
+    "caseback": "stainless steel",
+    "water_resistance": "10 bar"
+   },
+   "dial_colors": [
+    "red"
+   ],
+   "compass": {
+    "has": true,
+    "type": "electronic sensor"
+   },
+   "gmt": false,
+   "strap_bracelet": "silicone",
+   "market": "Japan only",
+   "msrp": {
+    "amount": 40000,
+    "currency": "JPY",
+    "year": 2016,
+    "note": "excl. tax"
+   },
+   "status": "limited",
+   "limited": {
+    "is_limited": true,
+    "quantity": 1000
+   },
+   "dial_story": {
+    "text": "",
+    "source_url": "https://prtimes.jp/main/html/rd/p/000000028.000010826.html"
+   },
+   "sources": [
+    {
+     "title": "PR Times, release on the smaller Bluetooth Alpinist, 2016",
+     "url": "https://prtimes.jp/main/html/rd/p/000000028.000010826.html",
+     "tier": "press"
+    },
+    {
+     "title": "PC Watch, 2016",
+     "url": "https://pc.watch.impress.co.jp/docs/news/1014729.html",
+     "tier": "press"
+    },
+    {
+     "title": "Kakaku.com, SBEK005 specifications",
+     "url": "https://kakaku.com/item/K0000901087/",
+     "tier": "database"
+    }
+   ]
+  },
+  {
+   "id": "sbek007",
+   "name": "Prospex Alpinist SBEK007",
+   "series": "Prospex Alpinist digital",
+   "year_intro": 2016,
+   "ref_primary": "SBEK007",
+   "ref_jp": "SBEK007",
+   "nickname": "Yuki-chan",
+   "movement": {
+    "caliber": "S811",
+    "type": "solar quartz, digital",
+    "accuracy": "±20 seconds per month"
+   },
+   "case": {
+    "diameter_mm": 44.9,
+    "length_mm": 53.8,
+    "thickness_mm": 12.5,
+    "material": "plastic",
+    "caseback": "stainless steel",
+    "water_resistance": "10 bar"
+   },
+   "dial_colors": [
+    "white"
+   ],
+   "compass": {
+    "has": true,
+    "type": "electronic sensor"
+   },
+   "gmt": false,
+   "strap_bracelet": "silicone",
+   "market": "Japan only",
+   "msrp": {
+    "amount": 40000,
+    "currency": "JPY",
+    "year": 2016,
+    "note": "excl. tax"
+   },
+   "status": "limited",
+   "limited": {
+    "is_limited": true,
+    "quantity": 1000
+   },
+   "dial_story": {
+    "text": "",
+    "source_url": "https://prtimes.jp/main/html/rd/p/000000028.000010826.html"
+   },
+   "sources": [
+    {
+     "title": "PR Times, release on the smaller Bluetooth Alpinist, 2016",
+     "url": "https://prtimes.jp/main/html/rd/p/000000028.000010826.html",
+     "tier": "press"
+    },
+    {
+     "title": "PC Watch, 2016",
+     "url": "https://pc.watch.impress.co.jp/docs/news/1014729.html",
+     "tier": "press"
+    },
+    {
+     "title": "Kakaku.com, SBEK007 specifications",
+     "url": "https://kakaku.com/item/K0000901086/",
+     "tier": "database"
+    }
+   ]
+  }
+ ]
+}

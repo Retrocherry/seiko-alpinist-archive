@@ -769,7 +769,7 @@
    "year_intro": 2020,
    "production_period": "2020–?",
    "ref_primary": "SPB123J1",
-   "ref_jp": null,
+   "ref_jp": "SBDC093",
    "ref_intl": "SPB123J1",
    "ref_us": "SPB123",
    "nickname": null,
@@ -835,6 +835,11 @@
      "title": "aBlogtoWatch",
      "url": "https://ablogtowatch.com/seiko-adds-four-new-alpinist-inspired-watches-to-prospex-line-for-2020",
      "tier": "press"
+    },
+    {
+     "title": "Shopping in Japan, SBDC093",
+     "url": "https://www.shoppinginjapan.net/sbdc093",
+     "tier": "dealer"
     }
    ],
    "uncertain_fields": [
@@ -1022,7 +1027,7 @@
    "year_intro": 2021,
    "production_period": "Aug 2021 (limited)",
    "ref_primary": "SJE085J1",
-   "ref_jp": null,
+   "ref_jp": "SBEN001",
    "ref_intl": "SJE085J1",
    "ref_us": "SJE085",
    "nickname": null,
@@ -1103,6 +1108,11 @@
      "title": "Seiko Italy product page SJE085J1",
      "url": "https://www.seikowatches.com/it-it/products/prospex/sje085j1",
      "tier": "official"
+    },
+    {
+     "title": "Seiko Japan, release of 25 February 2021",
+     "url": "https://www.seikowatches.com/jp-ja/news/20210225-99000223291",
+     "tier": "official-jp"
     }
    ],
    "uncertain_fields": [
@@ -1117,7 +1127,7 @@
    "year_intro": 2021,
    "production_period": "Aug 2021–",
    "ref_primary": "SPB241J1",
-   "ref_jp": null,
+   "ref_jp": "SBDC145",
    "ref_intl": "SPB241J1",
    "ref_us": "SPB241",
    "nickname": null,
@@ -1195,6 +1205,16 @@
      "title": "Fratello",
      "url": "https://fratellowatches.com/the-seiko-prospex-1959-alpinist-modern-re-interpretation-collection",
      "tier": "press"
+    },
+    {
+     "title": "Seiko Japan, release of 25 February 2021",
+     "url": "https://www.seikowatches.com/jp-ja/news/20210225-99000223291",
+     "tier": "official-jp"
+    },
+    {
+     "title": "Shopping in Japan, SBDC145",
+     "url": "https://www.shoppinginjapan.net/sbdc145",
+     "tier": "dealer"
     }
    ],
    "uncertain_fields": [
@@ -1210,7 +1230,7 @@
    "year_intro": 2021,
    "production_period": null,
    "ref_primary": "SPB243J1",
-   "ref_jp": null,
+   "ref_jp": "SBDC147",
    "ref_intl": "SPB243J1",
    "ref_us": "SPB243",
    "nickname": null,
@@ -1276,6 +1296,11 @@
      "title": "Seiko global product page SPB243J1 (Wayback)",
      "url": "https://web.archive.org/web/20210916153513/https://www.seikowatches.com/global-en/products/prospex/spb243j1",
      "tier": "official-archived"
+    },
+    {
+     "title": "Seiko Japan, release of 25 February 2021",
+     "url": "https://www.seikowatches.com/jp-ja/news/20210225-99000223291",
+     "tier": "official-jp"
     }
    ],
    "uncertain_fields": [
@@ -1293,7 +1318,7 @@
    "year_intro": 2021,
    "production_period": "Aug 2021–",
    "ref_primary": "SPB245J1",
-   "ref_jp": null,
+   "ref_jp": "SBDC149",
    "ref_intl": "SPB245J1",
    "ref_us": "SPB245",
    "nickname": null,
@@ -1366,6 +1391,11 @@
      "title": "Seiko global product page",
      "url": "https://www.seikowatches.com/global-en/products/prospex/spb245j1",
      "tier": "official"
+    },
+    {
+     "title": "Seiko Japan, release of 25 February 2021",
+     "url": "https://www.seikowatches.com/jp-ja/news/20210225-99000223291",
+     "tier": "official-jp"
     }
    ],
    "uncertain_fields": [
@@ -1380,7 +1410,7 @@
    "year_intro": 2021,
    "production_period": "Oct 2021 (limited)",
    "ref_primary": "SPB259J1",
-   "ref_jp": null,
+   "ref_jp": "SBDC151",
    "ref_intl": "SPB259J1",
    "ref_us": null,
    "nickname": "Ginza (140th anniversary)",
@@ -1454,6 +1484,11 @@
      "title": "Seiko global product page",
      "url": "https://www.seikowatches.com/global-en/products/prospex/spb259j1",
      "tier": "official"
+    },
+    {
+     "title": "Blacksmith, Seiko Alpinist guide",
+     "url": "https://www.blacksmithmods.fi/seiko-alpinist-guide/",
+     "tier": "collector"
     }
    ],
    "uncertain_fields": [
@@ -1468,7 +1503,7 @@
    "year_intro": 2020,
    "production_period": null,
    "ref_primary": "SPB155J1",
-   "ref_jp": null,
+   "ref_jp": "SBDC115",
    "ref_intl": "SPB155J1",
    "ref_us": "SPB155",
    "nickname": null,
@@ -1543,6 +1578,11 @@
      "title": "Time+Tide intro",
      "url": "https://timeandtidewatches.com/?p=7904",
      "tier": "press"
+    },
+    {
+     "title": "Plus9Time, all 2020 Seiko announcements",
+     "url": "https://www.plus9time.com/blog/2020/12/31/all-2020-seiko-announcements",
+     "tier": "press"
     }
    ],
    "uncertain_fields": [
@@ -1559,7 +1599,7 @@
    "year_intro": 2020,
    "production_period": null,
    "ref_primary": "SPB157J1",
-   "ref_jp": null,
+   "ref_jp": "SBDC117",
    "ref_intl": "SPB157J1",
    "ref_us": null,
    "nickname": null,
@@ -1635,6 +1675,11 @@
      "title": "Time+Tide intro",
      "url": "https://timeandtidewatches.com/?p=7904",
      "tier": "press"
+    },
+    {
+     "title": "Plus9Time, all 2020 Seiko announcements",
+     "url": "https://www.plus9time.com/blog/2020/12/31/all-2020-seiko-announcements",
+     "tier": "press"
     }
    ],
    "uncertain_fields": [
@@ -1650,7 +1695,7 @@
    "year_intro": 2020,
    "production_period": null,
    "ref_primary": "SPB159J1",
-   "ref_jp": null,
+   "ref_jp": "SBDC119",
    "ref_intl": "SPB159J1",
    "ref_us": null,
    "nickname": null,
@@ -1721,6 +1766,11 @@
      "title": "aBlogtoWatch review 15 Oct 2021",
      "url": "https://www.ablogtowatch.com/seiko-baby-alpinist-spb155-and-spb157-review/",
      "tier": "press"
+    },
+    {
+     "title": "Plus9Time, all 2020 Seiko announcements",
+     "url": "https://www.plus9time.com/blog/2020/12/31/all-2020-seiko-announcements",
+     "tier": "press"
     }
    ],
    "uncertain_fields": [
@@ -1735,7 +1785,7 @@
    "year_intro": 2020,
    "production_period": null,
    "ref_primary": "SPB211J1",
-   "ref_jp": null,
+   "ref_jp": "SBDC137",
    "ref_intl": "SPB211J1",
    "ref_us": null,
    "nickname": null,
@@ -1789,6 +1839,11 @@
      "title": "Seiko global product page",
      "url": "https://www.seikowatches.com/global-en/products/prospex/spb211j1",
      "tier": "official"
+    },
+    {
+     "title": "Shopping in Japan, SBDC137",
+     "url": "https://www.shoppinginjapan.net/alpinist-sbdc137",
+     "tier": "dealer"
     }
    ],
    "uncertain_fields": [
@@ -1805,7 +1860,7 @@
    "year_intro": 2021,
    "production_period": null,
    "ref_primary": "SPB209J1",
-   "ref_jp": null,
+   "ref_jp": "SBDC135",
    "ref_intl": "SPB209J1",
    "ref_us": null,
    "nickname": null,
@@ -1867,6 +1922,11 @@
      "title": "Seiko global product page",
      "url": "https://www.seikowatches.com/global-en/products/prospex/spb209j1",
      "tier": "official"
+    },
+    {
+     "title": "Shopping in Japan, SBDC135",
+     "url": "https://www.shoppinginjapan.net/alpinist-sbdc135",
+     "tier": "dealer"
     }
    ],
    "uncertain_fields": [
@@ -2121,7 +2181,7 @@
    "year_intro": 2023,
    "production_period": "Oct 2023 (limited)",
    "ref_primary": "SPB409J1",
-   "ref_jp": null,
+   "ref_jp": "SBEJ017",
    "ref_intl": "SPB409J1",
    "ref_us": null,
    "nickname": null,
@@ -2189,6 +2249,11 @@
      "title": "Seiko US press release 6 Sep 2023",
      "url": "https://www.seikowatches.com/us-en/news/20230906",
      "tier": "official"
+    },
+    {
+     "title": "Plus9Time, all 2023 Seiko announcements",
+     "url": "https://www.plus9time.com/blog/2024/01/01/all-2023-seiko-announcements",
+     "tier": "press"
     }
    ],
    "uncertain_fields": [
@@ -2203,7 +2268,7 @@
    "year_intro": 2025,
    "production_period": null,
    "ref_primary": "SPB503J1",
-   "ref_jp": "SBDC207 or SBDC209",
+   "ref_jp": "SBDC207",
    "ref_intl": "SPB503J1",
    "ref_us": "SPB503",
    "nickname": null,
@@ -2300,6 +2365,16 @@
      "title": "Time+Tide hands-on",
      "url": "https://timeandtidewatches.com/seiko-prospex-alpinist-spb503-spb505-spb507-hands-on/",
      "tier": "press"
+    },
+    {
+     "title": "Seiko Japan, SBDC207",
+     "url": "https://www.seikowatches.com/jp-ja/products/prospex/sbdc207",
+     "tier": "official-jp"
+    },
+    {
+     "title": "Plus9Time, all 2025 Seiko announcements",
+     "url": "https://www.plus9time.com/blog/2026/1/1/all-2025-seiko-announcements",
+     "tier": "press"
     }
    ],
    "uncertain_fields": [
@@ -2315,7 +2390,7 @@
    "year_intro": 2025,
    "production_period": null,
    "ref_primary": "SPB505J1",
-   "ref_jp": "SBDC207 or SBDC209",
+   "ref_jp": "SBDC209",
    "ref_intl": "SPB505J1",
    "ref_us": "SPB505",
    "nickname": null,
@@ -2390,6 +2465,16 @@
      "title": "Seiko US product page",
      "url": "https://www.seikowatches.com/us-en/products/prospex/spb505j1",
      "tier": "official"
+    },
+    {
+     "title": "Seiko Japan, SBDC209",
+     "url": "https://www.seikowatches.com/jp-ja/products/prospex/sbdc209",
+     "tier": "official-jp"
+    },
+    {
+     "title": "Plus9Time, all 2025 Seiko announcements",
+     "url": "https://www.plus9time.com/blog/2026/1/1/all-2025-seiko-announcements",
+     "tier": "press"
     }
    ],
    "uncertain_fields": [
@@ -2497,6 +2582,11 @@
      "title": "Seiko Japan SBDC211",
      "url": "https://www.seikowatches.com/jp-ja/products/prospex/sbdc211",
      "tier": "official"
+    },
+    {
+     "title": "Plus9Time, all 2025 Seiko announcements",
+     "url": "https://www.plus9time.com/blog/2026/1/1/all-2025-seiko-announcements",
+     "tier": "press"
     }
    ],
    "uncertain_fields": [
@@ -2595,7 +2685,7 @@
    "year_intro": 2021,
    "production_period": "Jan 2022–",
    "ref_primary": "SPB249J1",
-   "ref_jp": null,
+   "ref_jp": "SBDC159",
    "ref_intl": "SPB249J1",
    "ref_us": "SPB249",
    "nickname": "Deep Lake (name used by Seiko UK-region retail copy and press; not shown on Seiko global/US product pages)",
@@ -2681,6 +2771,11 @@
      "title": "First Class Watches retailer copy",
      "url": "https://www.firstclasswatches.co.uk/seiko-prospex-deep-lake-alpinist-automatic-watch-spb249j1-p-81873/",
      "tier": "retailer"
+    },
+    {
+     "title": "Shopping in Japan, SBDC159",
+     "url": "https://www.shoppinginjapan.net/sbdc159",
+     "tier": "dealer"
     }
    ],
    "uncertain_fields": [
@@ -2698,7 +2793,7 @@
    "year_intro": 2021,
    "production_period": "Jan 2022–?",
    "ref_primary": "SPB251J1",
-   "ref_jp": null,
+   "ref_jp": "SBDC161",
    "ref_intl": "SPB251J1",
    "ref_us": null,
    "nickname": "Forest Brown (retailer copy and press)",
@@ -2772,6 +2867,11 @@
      "title": "James Porter retailer copy",
      "url": "https://www.james-porter.co.uk/prospex-forest-brown-alpinist-spb251j1-5501229.html",
      "tier": "retailer"
+    },
+    {
+     "title": "Shopping in Japan, SBDC161",
+     "url": "https://www.shoppinginjapan.net/sbdc161",
+     "tier": "dealer"
     }
    ],
    "uncertain_fields": [
@@ -3218,7 +3318,7 @@
    "year_intro": 2023,
    "production_period": "2023 (limited)",
    "ref_primary": "SPB337J1",
-   "ref_jp": null,
+   "ref_jp": "SBDC185",
    "ref_intl": "SPB337J1",
    "ref_us": null,
    "nickname": "Night Vision (Seiko: 'The Black Series. A concept of night vision')",
@@ -3280,6 +3380,11 @@
      "title": "Seiko global product page SPB337J1 (Wayback)",
      "url": "https://web.archive.org/web/20231113044729/https://www.seikowatches.com/global-en/products/prospex/spb337j1",
      "tier": "official-archived"
+    },
+    {
+     "title": "Plus9Time, all 2023 Seiko announcements",
+     "url": "https://www.plus9time.com/blog/2024/01/01/all-2023-seiko-announcements",
+     "tier": "press"
     }
    ],
    "uncertain_fields": [
@@ -3383,7 +3488,7 @@
    "name": "Prospex Alpinist 'Save the Forest – Bamboo Grove' Thailand Limited Edition SPB435",
    "series": "Prospex Alpinist (Land) – 1959 Alpinist Modern Re-interpretation (regional LE)",
    "generation": "1959 Modern Re-interpretation (38mm, 6R35) – per retailer naming",
-   "year_intro": 2023,
+   "year_intro": 2024,
    "production_period": null,
    "ref_primary": "SPB435J1",
    "ref_jp": null,
@@ -3397,14 +3502,28 @@
     "landscape_kind": "bamboo forest (Thailand)",
     "verified_official": false
    },
-   "movement": null,
-   "case": null,
+   "movement": {
+    "caliber": "6R35",
+    "type": "automatic",
+    "jewels": 24,
+    "bph": 21600,
+    "power_reserve_h": 70,
+    "hacking": true,
+    "hand_winding": true,
+    "accuracy": "+25 to -15 seconds per day"
+   },
+   "case": {
+    "diameter_mm": 38,
+    "thickness_mm": 12.9,
+    "lug_to_lug_mm": 46.2,
+    "material": "stainless steel"
+   },
    "dial_colors": [
     "bamboo green, woven-bamboo pattern",
     "gold-coated hands"
    ],
    "compass": {
-    "has": null,
+    "has": false,
     "type": null
    },
    "gmt": false,
@@ -3441,6 +3560,11 @@
     {
      "title": "Bangkok Post 'A tribute to the forest' (paywalled, not read)",
      "url": "https://www.bangkokpost.com/life/social-and-lifestyle/2735095/a-tribute-to-the-forest",
+     "tier": "press"
+    },
+    {
+     "title": "Plus9Time, all 2024 Seiko announcements",
+     "url": "https://www.plus9time.com/blog/2025/1/1/all-2024-seiko-announcements",
      "tier": "press"
     }
    ],
@@ -3621,7 +3745,7 @@
    "year_intro": 2021,
    "production_period": null,
    "ref_primary": "SPB210J1",
-   "ref_jp": null,
+   "ref_jp": "SBDC136",
    "ref_intl": "SPB210J1",
    "ref_us": "SPB210",
    "nickname": "'Sunbeam Forest' (UK retailer naming only; not on Seiko pages)",
@@ -3696,6 +3820,11 @@
      "title": "Professional Watches (dealer blog), 5 Apr 2021",
      "url": "https://professionalwatches.com/2021-seiko-alpinist-spb210-and-spb209/",
      "tier": "retailer"
+    },
+    {
+     "title": "Shopping in Japan, SBDC136",
+     "url": "https://www.shoppinginjapan.net/sbdc136",
+     "tier": "dealer"
     }
    ],
    "uncertain_fields": [
@@ -3711,7 +3840,7 @@
    "year_intro": 2020,
    "production_period": null,
    "ref_primary": "SPB212J1",
-   "ref_jp": null,
+   "ref_jp": "SBDC138",
    "ref_intl": "SPB212J1",
    "ref_us": null,
    "nickname": null,
@@ -3765,6 +3894,11 @@
      "title": "Seiko global product page",
      "url": "https://www.seikowatches.com/global-en/products/prospex/spb212j1",
      "tier": "official"
+    },
+    {
+     "title": "Shopping in Japan, SBDC138",
+     "url": "https://www.shoppinginjapan.net/sbdc138",
+     "tier": "dealer"
     }
    ],
    "uncertain_fields": [

@@ -227,5 +227,56 @@
    "status": "new"
   }
  ],
- "not_accessible": "Neither edition was read in full. Amazon's Kindle 'Read sample' was not read: the browser tool refused read.amazon.com and no other route was tried. Only four Alpinist-related pages or part-pages of the 2022 book were legible: pages 10, 29 and 60 (Plus9Time images) and one page photographed by Fratello about the revival; the J13033 Type 1 page was only partly legible, including a sentence about versions of that model that could not be read. A Watchuseek thread on the book and a Slashmarket J13033 listing could not be opened (blocked). A search summary of that listing says the book calls the late J13033 the prototype for the 1995 revival; this was NOT verified and sits awkwardly with the J13079 microfilm statement, so do not use it. Nothing attributed to the book was found on J13043, J13049, the 85899 as a model, cal. 850/851 winding type, whether the Laurel and Champion movements match, case dimensions, case makers or production end dates; those disputes stay open. ATTRIBUTION CHECK on our vintage.json: the claim that 24-hour markings are unique to J13079 is credited to Ryugo's book, but in the Fratello review it reads as the reviewer's own remark, so it should be credited to Fratello."
+ "not_accessible": "Neither edition was read in full. Amazon's Kindle 'Read sample' was not read: the browser tool refused read.amazon.com and no other route was tried. Only four Alpinist-related pages or part-pages of the 2022 book were legible: pages 10, 29 and 60 (Plus9Time images) and one page photographed by Fratello about the revival; the J13033 Type 1 page was only partly legible, including a sentence about versions of that model that could not be read. A Watchuseek thread on the book and a Slashmarket J13033 listing could not be opened (blocked). A search summary of that listing says the book calls the late J13033 the prototype for the 1995 revival; this was NOT verified and sits awkwardly with the J13079 microfilm statement, so do not use it. Nothing attributed to the book was found on J13043, J13049, the 85899 as a model, cal. 850/851 winding type, whether the Laurel and Champion movements match, case dimensions, case makers or production end dates; those disputes stay open. ATTRIBUTION CHECK on our vintage.json: the claim that 24-hour markings are unique to J13079 is credited to Ryugo's book, but in the Fratello review it reads as the reviewer's own remark, so it should be credited to Fratello.",
+ "pages_read": {
+  "edition": "2024 paperback, 120 pages, owner's copy",
+  "read": "pages 2 and 10 to 41",
+  "note": "Paraphrased. Page photographs are not published.",
+  "facts": [
+   {
+    "page": 2,
+    "text": "Yaichi Hotta, captain of the Rikkyo University climbing club, carried a Seikosha pocket watch on the 1936 first ascent of Nanda Kot."
+   },
+   {
+    "page": 10,
+    "text": "Laurel Alpinist launched December 1959 with Caliber 11 Laurel 55, derived from the Type 11 Marvel, developed at the Suwa factory of Daini Seikosha; case 14041 shared with the Marvel."
+   },
+   {
+    "page": 14,
+    "text": "Hang tags: 4,500 yen, stainless steel, dustproof, 17 jewels, Diashock; for mountaineering and skiing."
+   },
+   {
+    "page": 16,
+    "text": "White dial came a little later than black and sold for a short time, so it is rarer. Its caseback leaves out the inner lines."
+   },
+   {
+    "page": 18,
+    "text": "Movement signed Seikosha 17 Jewels; finishes that do not affect accuracy were left out."
+   },
+   {
+    "page": 20,
+    "text": "Seiko News no. 18, December 1959, lists it at 4,500 yen."
+   },
+   {
+    "page": 22,
+    "text": "No original drawings are held by Seiko Epson or Seiko Watch. Epson research: developed and made at Suwa, with no record of a move to Daini. After the 1959 split the Alpinist became a Daini product and the Champion Alpinist was newly made."
+   },
+   {
+    "page": 24,
+    "text": "Marvel 14041 and Laurel Alpinist share one case and crown."
+   },
+   {
+    "page": 30,
+    "text": "Safir 14041: believed to be an export Laurel Alpinist. Found in Turkey."
+   },
+   {
+    "page": 34,
+    "text": "Champion 14041: Type 11 Champion movement completed September 1960; believed made no earlier than December 1960, for export. Found in the United States."
+   },
+   {
+    "page": 38,
+    "text": "Laurel for an unidentified dealer whose name ends in SONS, marked Antimagnetic. Found in Pakistan. Thought to be the oldest of the export group."
+   }
+  ]
+ }
 }

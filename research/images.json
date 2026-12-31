@@ -1414,6 +1414,48 @@
       "verified": "HTTP 200 image/png; image viewed and matches page alt text",
       "alt": "A grey-dial Seiko Alpinist worn on a wrist with a tweed jacket",
       "caption": "The 1959 Alpinist Modern Re-interpretation on the wrist. © Seiko Watch Corporation."
+    },
+    {
+      "id": "huai-kha-khaeng",
+      "file": "assets/img/landscape/huai-kha-khaeng.jpg",
+      "kind": "landscape",
+      "subject": "Huai Kha Khaeng Wildlife Sanctuary, Thailand",
+      "title": "File:Herd of wild ungulates in grassland at Huai Kha Khaeng Wildlife Sanctuary.jpg",
+      "author": "Mr.chaloemsak",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Herd_of_wild_ungulates_in_grassland_at_Huai_Kha_Khaeng_Wildlife_Sanctuary.jpg",
+      "original_size": "7008x4672",
+      "alt": "A herd grazing below forested hills",
+      "caption": "Huai Kha Khaeng Wildlife Sanctuary, Thailand."
+    },
+    {
+      "id": "sierra-madre-luzon",
+      "file": "assets/img/landscape/sierra-madre-luzon.jpg",
+      "kind": "landscape",
+      "subject": "The Sierra Madre, Luzon, Philippines",
+      "title": "File:Sierra Madre Mountain.jpg",
+      "author": "Klienneeco",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sierra_Madre_Mountain.jpg",
+      "original_size": "3500x2334",
+      "alt": "Sunrise over cloud-filled valleys and forest",
+      "caption": "The Sierra Madre, Luzon, Philippines."
+    },
+    {
+      "id": "simpson-dune",
+      "file": "assets/img/landscape/simpson-dune.jpg",
+      "kind": "landscape",
+      "subject": "A dune in the Simpson Desert, Australia",
+      "title": "File:Andado2 - Christopher Watson.jpg",
+      "author": "Christopher Watson (http://www.comebirdwatching.blogspot.com/)",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Andado2_-_Christopher_Watson.jpg",
+      "original_size": "1600x1200",
+      "alt": "Ripples on a red sand dune",
+      "caption": "A dune in the Simpson Desert, Australia."
     }
   ]
 }

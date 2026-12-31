@@ -1,6 +1,6 @@
 # Seiko Alpinist Archive
 
-Every Seiko Alpinist since 1959: 58 references, their history, movements and mountains. An independent fan archive, not affiliated with Seiko.
+Every Seiko Alpinist since 1959: 88 references, their history, movements and mountains. An independent fan archive, not affiliated with Seiko.
 
 Live at https://retrocherry.github.io/seiko-alpinist-archive/
 

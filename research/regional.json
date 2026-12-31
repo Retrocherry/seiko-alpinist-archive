@@ -1,0 +1,327 @@
+{
+ "generated": "2026-12-29",
+ "models": [
+  {
+   "id": "spb197",
+   "name": "Prospex Alpinist SPB197",
+   "series": "Prospex Alpinist regional",
+   "year_intro": 2021,
+   "ref_primary": "SPB197J1",
+   "ref_intl": "SPB197J1",
+   "nickname": "Mountain Glacier",
+   "movement": {
+    "caliber": "6R35",
+    "type": "automatic",
+    "jewels": 24,
+    "bph": 21600,
+    "power_reserve_h": 70,
+    "hacking": true,
+    "hand_winding": true,
+    "accuracy": "+25 to -15 seconds per day"
+   },
+   "case": {
+    "diameter_mm": 39.5,
+    "thickness_mm": 13.2,
+    "lug_to_lug_mm": 46.4,
+    "lug_width_mm": 20,
+    "material": "stainless steel",
+    "crystal": "curved sapphire with magnifier",
+    "water_resistance": "20 bar",
+    "caseback": "see-through screw case back"
+   },
+   "dial_colors": [
+    "green-blue"
+   ],
+   "compass": {
+    "has": true,
+    "type": "inner rotating ring"
+   },
+   "gmt": false,
+   "strap_bracelet": "steel bracelet",
+   "market": "Europe",
+   "msrp": {
+    "amount": 690,
+    "currency": "GBP",
+    "year": 2021
+   },
+   "status": "limited",
+   "limited": {
+    "is_limited": true,
+    "quantity": 2021
+   },
+   "dial_story": null,
+   "sources": [
+    {
+     "title": "WatchCharts listing, SPB197J1 European limited edition",
+     "url": "https://marketplace.watchcharts.com/listing/27487330-seiko-prospex-alpinist-european-exclusive-limited-edition-spb197j1",
+     "tier": "dealer"
+    },
+    {
+     "title": "Blacksmith, Seiko Alpinist guide",
+     "url": "https://www.blacksmithmods.fi/seiko-alpinist-guide/",
+     "tier": "collector"
+    }
+   ]
+  },
+  {
+   "id": "spb339",
+   "name": "Prospex Alpinist SPB339",
+   "series": "Prospex Alpinist regional",
+   "year_intro": 2022,
+   "ref_primary": "SPB339J1",
+   "ref_intl": "SPB339J1",
+   "nickname": null,
+   "movement": {
+    "caliber": "6R35",
+    "type": "automatic",
+    "jewels": 24,
+    "bph": 21600,
+    "power_reserve_h": 70,
+    "hacking": true,
+    "hand_winding": true,
+    "accuracy": "+25 to -15 seconds per day"
+   },
+   "case": {
+    "diameter_mm": 39.5,
+    "thickness_mm": 13.2,
+    "lug_to_lug_mm": 46.4,
+    "lug_width_mm": 20,
+    "material": "stainless steel",
+    "crystal": "curved sapphire with magnifier",
+    "water_resistance": "20 bar",
+    "caseback": "see-through screw case back"
+   },
+   "dial_colors": [
+    "blue, textured"
+   ],
+   "compass": {
+    "has": true,
+    "type": "inner rotating ring"
+   },
+   "gmt": false,
+   "strap_bracelet": "nylon",
+   "market": "China",
+   "msrp": null,
+   "status": "limited",
+   "limited": {
+    "is_limited": true,
+    "quantity": 500
+   },
+   "dial_story": null,
+   "sources": [
+    {
+     "title": "Plus9Time, all 2022 Seiko announcements",
+     "url": "https://www.plus9time.com/blog/2023/01/01/all-2022-seiko-announcements",
+     "tier": "press"
+    },
+    {
+     "title": "Blacksmith, Seiko Alpinist guide",
+     "url": "https://www.blacksmithmods.fi/seiko-alpinist-guide/",
+     "tier": "collector"
+    }
+   ]
+  },
+  {
+   "id": "spb341",
+   "name": "Prospex Alpinist SPB341",
+   "series": "Prospex Alpinist regional",
+   "year_intro": 2022,
+   "ref_primary": "SPB341J1",
+   "ref_intl": "SPB341J1",
+   "nickname": "Save the Forest",
+   "movement": {
+    "caliber": "6R35",
+    "type": "automatic",
+    "jewels": 24,
+    "bph": 21600,
+    "power_reserve_h": 70,
+    "hacking": true,
+    "hand_winding": true,
+    "accuracy": "+25 to -15 seconds per day"
+   },
+   "case": {
+    "diameter_mm": 39.5,
+    "thickness_mm": 13.2,
+    "lug_to_lug_mm": 46.4,
+    "lug_width_mm": 20,
+    "material": "stainless steel",
+    "crystal": "curved sapphire with magnifier",
+    "water_resistance": "20 bar",
+    "caseback": "see-through screw case back"
+   },
+   "dial_colors": [
+    "deep green, textured"
+   ],
+   "compass": {
+    "has": true,
+    "type": "inner rotating ring"
+   },
+   "gmt": false,
+   "strap_bracelet": "steel bracelet, green leather",
+   "market": "Thailand",
+   "msrp": null,
+   "status": "limited",
+   "limited": {
+    "is_limited": true,
+    "quantity": 1000
+   },
+   "dial_story": {
+    "text": "",
+    "source_url": "https://www.thewatchalley.com/watch/rare-seiko-prospex-alpinist-seub-nakhasathien-spb341-spb341j1-thailand-exclusive-save-the-forest-limited-edition-1000pcs"
+   },
+   "sources": [
+    {
+     "title": "Plus9Time, all 2022 Seiko announcements",
+     "url": "https://www.plus9time.com/blog/2023/01/01/all-2022-seiko-announcements",
+     "tier": "press"
+    },
+    {
+     "title": "The Watch Alley, SPB341J1",
+     "url": "https://www.thewatchalley.com/watch/rare-seiko-prospex-alpinist-seub-nakhasathien-spb341-spb341j1-thailand-exclusive-save-the-forest-limited-edition-1000pcs",
+     "tier": "dealer"
+    },
+    {
+     "title": "Blacksmith, Seiko Alpinist guide",
+     "url": "https://www.blacksmithmods.fi/seiko-alpinist-guide/",
+     "tier": "collector"
+    }
+   ]
+  },
+  {
+   "id": "spb489",
+   "name": "Prospex Alpinist SPB489",
+   "series": "Prospex Alpinist regional",
+   "year_intro": 2024,
+   "ref_primary": "SPB489J1",
+   "ref_intl": "SPB489J1",
+   "nickname": "Red Desert",
+   "movement": {
+    "caliber": "6R35",
+    "type": "automatic",
+    "jewels": 24,
+    "bph": 21600,
+    "power_reserve_h": 70,
+    "hacking": true,
+    "hand_winding": true,
+    "accuracy": "+25 to -15 seconds per day"
+   },
+   "case": {
+    "diameter_mm": 39.5,
+    "thickness_mm": 13.2,
+    "lug_to_lug_mm": 46.4,
+    "lug_width_mm": 20,
+    "material": "stainless steel",
+    "crystal": "curved sapphire with magnifier",
+    "water_resistance": "20 bar",
+    "caseback": "see-through screw case back"
+   },
+   "dial_colors": [
+    "red, wave texture"
+   ],
+   "compass": {
+    "has": true,
+    "type": "inner rotating ring"
+   },
+   "gmt": false,
+   "strap_bracelet": "leather",
+   "market": "Australia and New Zealand",
+   "msrp": {
+    "amount": 1250,
+    "currency": "AUD",
+    "year": 2024
+   },
+   "status": "limited",
+   "limited": {
+    "is_limited": true,
+    "quantity": 1000
+   },
+   "dial_story": {
+    "text": "",
+    "source_url": "https://timeandtidewatches.com/seiko-prospex-alpinist-australasian-limited-edition-spb489j-introducing/"
+   },
+   "sources": [
+    {
+     "title": "Time+Tide, introducing the SPB489J",
+     "url": "https://timeandtidewatches.com/seiko-prospex-alpinist-australasian-limited-edition-spb489j-introducing/",
+     "tier": "press"
+    },
+    {
+     "title": "Boss Hunting, SPB489J",
+     "url": "https://www.bosshunting.com.au/style/watches/seiko-spb489j-prospex-alpinist-australasian-limited-edition",
+     "tier": "press"
+    },
+    {
+     "title": "Plus9Time, all 2024 Seiko announcements",
+     "url": "https://www.plus9time.com/blog/2025/1/1/all-2024-seiko-announcements",
+     "tier": "press"
+    }
+   ]
+  },
+  {
+   "id": "spb491",
+   "name": "Prospex Alpinist SPB491",
+   "series": "Prospex Alpinist regional",
+   "year_intro": 2024,
+   "ref_primary": "SPB491J1",
+   "ref_intl": "SPB491J1",
+   "nickname": "Whiskered Pitta",
+   "movement": {
+    "caliber": "6R35",
+    "type": "automatic",
+    "jewels": 24,
+    "bph": 21600,
+    "power_reserve_h": 70,
+    "hacking": true,
+    "hand_winding": true,
+    "accuracy": "+25 to -15 seconds per day"
+   },
+   "case": {
+    "diameter_mm": 39.5,
+    "thickness_mm": 13.2,
+    "lug_to_lug_mm": 46.4,
+    "lug_width_mm": 20,
+    "material": "stainless steel",
+    "crystal": "curved sapphire with magnifier",
+    "water_resistance": "20 bar",
+    "caseback": "see-through screw case back"
+   },
+   "dial_colors": [
+    "brown, feather texture"
+   ],
+   "compass": {
+    "has": true,
+    "type": "inner rotating ring"
+   },
+   "gmt": false,
+   "strap_bracelet": "steel bracelet, brown leather",
+   "market": "Philippines",
+   "msrp": null,
+   "status": "limited",
+   "limited": {
+    "is_limited": true,
+    "quantity": 1288
+   },
+   "dial_story": {
+    "text": "",
+    "source_url": "https://www.plus9time.com/blog/2025/1/1/all-2024-seiko-announcements"
+   },
+   "sources": [
+    {
+     "title": "Plus9Time, all 2024 Seiko announcements",
+     "url": "https://www.plus9time.com/blog/2025/1/1/all-2024-seiko-announcements",
+     "tier": "press"
+    },
+    {
+     "title": "The Watch Alley, SPB491J1",
+     "url": "https://www.thewatchalley.com/watch/seiko-prospex-alpinist-whiskered-pitta-spb491-spb491j1-5th-philippine-limited-edition-1288pcs",
+     "tier": "dealer"
+    },
+    {
+     "title": "Blacksmith, Seiko Alpinist guide",
+     "url": "https://www.blacksmithmods.fi/seiko-alpinist-guide/",
+     "tier": "collector"
+    }
+   ]
+  }
+ ]
+}

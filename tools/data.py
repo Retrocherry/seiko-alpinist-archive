@@ -15,8 +15,9 @@ def load(name, default=None):
     return json.loads(p.read_text()) if p.exists() else (default if default is not None else {})
 
 vintage, sarb, prospex = load('vintage.json'), load('sarb.json'), load('prospex.json')
+digital, regional = load('digital.json'), load('regional.json')
 context, images = load('context.json'), load('images.json', {'images': []})
-for extra in ('images_official2.json', 'images_cc.json', 'images_owner.json'):          # later photo passes
+for extra in ('images_official2.json', 'images_cc.json', 'images_owner.json', 'images_digital.json'):          # later photo passes
     images['images'] += load(extra, {'images': []}).get('images', [])
 curation = load('curation.json')          # editorial decisions (series text, story overrides, image picks)
 
@@ -45,7 +46,7 @@ def img_rec(i, alt=None):
     if i.get('hotlink') or (i.get('url') and not i.get('file')):
         return {'src': i['url'], 'thumb': i['url'], 'alt': alt or i.get('alt') or i.get('subject'),
                 'credit': i.get('credit') or '© Seiko Watch Corporation', 'source': i.get('source_page') or i.get('source_url'),
-                'license': 'Official image, linked from Seiko' if 'seiko' in (i.get('credit') or '© Seiko').lower() else ('Owner photo, linked with credit' if 'photo:' in (i.get('credit') or '').lower() else 'Linked from the publisher with credit'), 'hotlink': True, 'transparent': i.get('transparent', True), 'caption': i.get('caption')}
+                'license': 'Official image, linked from Seiko' if 'seiko' in (i.get('credit') or '© Seiko').lower() else ('Owner photo, linked with credit' if 'photo:' in (i.get('credit') or '').lower() else 'Linked from the publisher with credit'), 'hotlink': True, 'transparent': i.get('transparent', True), 'white': i.get('white', False), 'caption': i.get('caption')}
     f = i.get('file'); f9 = i.get('file_900') or f
     return {'src': f, 'thumb': f9, 'alt': alt or i.get('alt') or i.get('subject'),
             'credit': f"{i.get('author') or 'Unknown author'}", 'source': i.get('source_url'),
@@ -96,7 +97,7 @@ def norm_model(m, era):
     if msrp and msrp.get('amount'):
         cur = msrp.get('currency') or ''
         amt = msrp['amount']
-        sym = {'USD': '$', 'JPY': '¥', 'EUR': '€', 'GBP': '£'}.get(cur, cur + ' ')
+        sym = {'USD': '$', 'JPY': '¥', 'EUR': '€', 'GBP': '£', 'AUD': 'A$'}.get(cur, cur + ' ')
         msrp_label = f"{sym}{amt:,.0f}" if isinstance(amt, (int, float)) else f"{sym}{amt}"
         if msrp.get('year'): msrp_label += f" ({msrp['year']})"
         if msrp.get('note') and 'excl' in str(msrp.get('note')).lower(): msrp_label += ' excl. tax'
@@ -109,7 +110,7 @@ def norm_model(m, era):
                'jewels': clean_num(mv.get('jewels')), 'bph': clean_num(mv.get('bph')), 'pr': clean_num(mv.get('power_reserve_h')),
                'hack': mv.get('hacking'), 'wind': mv.get('hand_winding'), 'acc': mv.get('accuracy'), 'gmt': mv.get('gmt'), 'notes': mv.get('notes')},
         'cs': {'dia': clean_num(cs.get('diameter_mm')), 'thick': clean_num(cs.get('thickness_mm')), 'l2l': clean_num(cs.get('lug_to_lug_mm')),
-               'lug': clean_num(cs.get('lug_width_mm')), 'mat': cs.get('material'), 'crystal': crystal, 'crystalKind': ck,
+               'lug': clean_num(cs.get('lug_width_mm')), 'len': clean_num(cs.get('length_mm')), 'mat': cs.get('material'), 'crystal': crystal, 'crystalKind': ck,
                'wr': cs.get('water_resistance'), 'back': cs.get('caseback'), 'crown': cs.get('crown')},
         'dials': dials, 'story': story, 'compass': m.get('compass') or {'has': False, 'type': None}, 'gmt': bool(m.get('gmt')),
         'strap': m.get('strap_bracelet'), 'market': market, 'jpOnly': jp_only,
@@ -125,7 +126,7 @@ def clean_nick(n):
     return n if n and n[0].isupper() and len(n) < 32 else None
 
 models = []
-for era, src in (('vintage', vintage), ('sarb', sarb), ('prospex', prospex)):
+for era, src in (('vintage', vintage), ('sarb', sarb), ('prospex', prospex), ('prospex', regional), ('digital', digital)):
     for m in src.get('models', []):
         models.append(norm_model(m, era))
 seen = {}
